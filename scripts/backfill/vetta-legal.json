@@ -1,0 +1,833 @@
+{
+ "runId": "2026-W47-vetta",
+ "slug": "vetta",
+ "supportEmail": "support@scriptiastories.com",
+ "legal": {
+  "documents": [
+   {
+    "docKey": "privacy",
+    "slug": "privacy",
+    "lastUpdated": "2026-11-19",
+    "title": {
+     "en": "Vetta Privacy Policy",
+     "es": "Política de privacidad de Vetta",
+     "ca": "Política de privacitat de Vetta"
+    },
+    "description": {
+     "en": "How Vetta, the gym training and nutrition app, handles your information: what it keeps on your iPhone, what it reads from Apple Health and what we never collect.",
+     "es": "Cómo trata tu información Vetta, la app de entrenamiento y nutrición: qué guarda en tu iPhone, qué lee de Salud de Apple y qué no recogemos nunca.",
+     "ca": "Com tracta la teva informació Vetta, l'app d'entrenament i nutrició: què desa al teu iPhone, què llegeix de Salut d'Apple i què no recollim mai."
+    },
+    "sections": [
+     {
+      "id": "introduction",
+      "title": {
+       "en": "Introduction",
+       "es": "Introducción",
+       "ca": "Introducció"
+      },
+      "body": {
+       "en": [
+        "This Privacy Policy explains how Vetta, a strength training and nutrition app developed by Idion, handles your information. It applies to the Vetta app for iPhone and its Apple Watch app, widgets and Live Activities, not to other Idion products.",
+        "Vetta is built so that we never receive your personal information: there is no account, no sign-in and no Vetta server. The app has no network connection of its own, so your training, food, body and Health information is processed on your devices and never reaches Idion."
+       ],
+       "es": [
+        "Esta Política de privacidad explica cómo trata tu información Vetta, una app de entrenamiento de fuerza y nutrición desarrollada por Idion. Se aplica a la app Vetta para iPhone y a su app para Apple Watch, sus widgets y sus Actividades en directo, no a otros productos de Idion.",
+        "Vetta está diseñada para que nunca recibamos tus datos personales: no hay cuenta, no hay inicio de sesión y no existe ningún servidor de Vetta. La app no tiene conexión de red propia, así que tu información de entrenamiento, alimentación, cuerpo y Salud se trata en tus dispositivos y nunca llega a Idion."
+       ],
+       "ca": [
+        "Aquesta Política de privacitat explica com tracta la teva informació Vetta, una app d'entrenament de força i nutrició desenvolupada per Idion. S'aplica a l'app Vetta per a iPhone i a la seva app per a Apple Watch, els seus ginys i les seves Activitats en directe, no a altres productes d'Idion.",
+        "Vetta està dissenyada perquè mai no rebem les teves dades personals: no hi ha compte, no hi ha inici de sessió i no existeix cap servidor de Vetta. L'app no té connexió de xarxa pròpia, així que la teva informació d'entrenament, alimentació, cos i Salut es tracta als teus dispositius i mai no arriba a Idion."
+       ]
+      }
+     },
+     {
+      "id": "informationYouEnter",
+      "title": {
+       "en": "Information you enter",
+       "es": "Información que introduces",
+       "ca": "Informació que introdueixes"
+      },
+      "body": {
+       "en": [
+        "To build your plan, Vetta asks for your training goal, experience, available days, session length, equipment and any movement you want to avoid. If you want calorie and macro targets, it also asks for the sex used by the energy formula, year of birth, height, weight and an eating goal; you can skip these.",
+        "As you use the app you may add workouts, sets, loads and repetitions, effort ratings, notes about discomfort, meals and foods, body weight entries, goals and check-ins. All of this is stored by the app on your iPhone. Some of it, such as body weight and discomfort notes, is health information; it is never sent to us."
+       ],
+       "es": [
+        "Para crear tu plan, Vetta te pregunta tu objetivo de entrenamiento, experiencia, días disponibles, duración de las sesiones, material y cualquier movimiento que quieras evitar. Si quieres objetivos de calorías y macros, también te pregunta el sexo que usa la fórmula de energía, año de nacimiento, altura, peso y un objetivo de alimentación; puedes saltarte estas preguntas.",
+        "Mientras usas la app puedes añadir entrenos, series, cargas y repeticiones, valoraciones de esfuerzo, notas sobre molestias, comidas y alimentos, registros de peso, objetivos y revisiones. La app guarda todo esto en tu iPhone. Parte de ello, como el peso corporal y las notas de molestias, es información de salud; nunca nos llega."
+       ],
+       "ca": [
+        "Per crear el teu pla, Vetta et pregunta el teu objectiu d'entrenament, experiència, dies disponibles, durada de les sessions, material i qualsevol moviment que vulguis evitar. Si vols objectius de calories i macros, també et pregunta el sexe que fa servir la fórmula d'energia, any de naixement, alçada, pes i un objectiu d'alimentació; pots saltar-te aquestes preguntes.",
+        "Mentre fas servir l'app pots afegir entrenaments, sèries, càrregues i repeticions, valoracions d'esforç, notes sobre molèsties, menjars i aliments, registres de pes, objectius i revisions. L'app desa tot això al teu iPhone. Una part, com el pes corporal i les notes de molèsties, és informació de salut; mai no ens arriba."
+       ]
+      }
+     },
+     {
+      "id": "appleHealth",
+      "title": {
+       "en": "Apple Health",
+       "es": "Salud de Apple",
+       "ca": "Salut d'Apple"
+      },
+      "body": {
+       "en": [
+        "If you choose to connect Apple Health, Vetta asks for permission one category at a time and reads only what you allow: daily steps, workouts recorded by other apps and devices, and body weight. It shows this beside your plan as context. Vetta never writes to Health, and Health data never changes your plan, your targets or your nutrition guidance by itself.",
+        "Health data stays on your iPhone. It is not included in exports or in the iCloud Drive copy, it is never sent to Idion or anyone else, and it is never used for advertising, marketing or data mining. You can turn off any category in the Health app at any time."
+       ],
+       "es": [
+        "Si decides conectar Salud de Apple, Vetta pide permiso categoría a categoría y solo lee lo que permites: pasos diarios, entrenos registrados por otras apps y dispositivos, y peso corporal. Lo muestra junto a tu plan como contexto. Vetta nunca escribe en Salud, y los datos de Salud nunca cambian por sí solos tu plan, tus objetivos ni tu orientación nutricional.",
+        "Los datos de Salud se quedan en tu iPhone. No se incluyen en las exportaciones ni en la copia de iCloud Drive, nunca se envían a Idion ni a nadie, y nunca se usan para publicidad, marketing ni minería de datos. Puedes desactivar cualquier categoría en la app Salud cuando quieras."
+       ],
+       "ca": [
+        "Si decideixes connectar Salut d'Apple, Vetta demana permís categoria a categoria i només llegeix el que permets: passos diaris, entrenaments registrats per altres apps i dispositius, i pes corporal. Ho mostra al costat del teu pla com a context. Vetta mai no escriu a Salut, i les dades de Salut mai no canvien per si soles el teu pla, els teus objectius ni la teva orientació nutricional.",
+        "Les dades de Salut es queden al teu iPhone. No s'inclouen a les exportacions ni a la còpia d'iCloud Drive, mai no s'envien a Idion ni a ningú, i mai no es fan servir per a publicitat, màrqueting ni mineria de dades. Pots desactivar qualsevol categoria a l'app Salut quan vulguis."
+       ]
+      }
+     },
+     {
+      "id": "mealPhotos",
+      "title": {
+       "en": "Meal photos",
+       "es": "Fotos de comidas",
+       "ca": "Fotos de menjars"
+      },
+      "body": {
+       "en": [
+        "You can choose a photo of a meal so Vetta suggests its foods and amounts. The photo is read on your iPhone by Apple's on-device model; it is not uploaded anywhere. The photo is deleted as soon as you save or discard the meal, and only the foods you confirm are kept."
+       ],
+       "es": [
+        "Puedes elegir una foto de una comida para que Vetta sugiera sus alimentos y cantidades. La foto la lee en tu iPhone el modelo de Apple que funciona en el dispositivo; no se sube a ningún sitio. La foto se borra en cuanto guardas o descartas la comida, y solo se conservan los alimentos que confirmas."
+       ],
+       "ca": [
+        "Pots triar una foto d'un menjar perquè Vetta en suggereixi els aliments i les quantitats. La foto la llegeix al teu iPhone el model d'Apple que funciona al dispositiu; no es puja enlloc. La foto s'esborra tan bon punt deses o descartes el menjar, i només es conserven els aliments que confirmes."
+       ]
+      }
+     },
+     {
+      "id": "iCloudCopy",
+      "title": {
+       "en": "iCloud Drive copy and exports",
+       "es": "Copia en iCloud Drive y exportaciones",
+       "ca": "Còpia a iCloud Drive i exportacions"
+      },
+      "body": {
+       "en": [
+        "If you turn on Back up to iCloud Drive in Profile › Privacy & data, Vetta keeps a copy of your data in Vetta's folder of your own iCloud Drive so a new iPhone can pick up where you left off. The copy does not include Health values or meal photos. It belongs to your Apple Account, Apple stores it under its own privacy policy, and Idion cannot read it. You can turn the copy off at any time.",
+        "You can also export your data as a file and import it again later. An export goes only where you choose to save or send it."
+       ],
+       "es": [
+        "Si activas Copia en iCloud Drive en Perfil › Privacidad y datos, Vetta guarda una copia de tus datos en la carpeta de Vetta de tu propio iCloud Drive para que un iPhone nuevo continúe donde lo dejaste. La copia no incluye valores de Salud ni fotos de comidas. Pertenece a tu cuenta de Apple, Apple la almacena según su propia política de privacidad, e Idion no puede leerla. Puedes desactivar la copia cuando quieras.",
+        "También puedes exportar tus datos en un archivo e importarlo de nuevo más adelante. Una exportación solo va adonde tú decidas guardarla o enviarla."
+       ],
+       "ca": [
+        "Si actives Copia en iCloud Drive a Perfil › Privacidad y datos, Vetta desa una còpia de les teves dades a la carpeta de Vetta del teu propi iCloud Drive perquè un iPhone nou continuï on ho vas deixar. La còpia no inclou valors de Salut ni fotos de menjars. Pertany al teu compte d'Apple, Apple l'emmagatzema segons la seva pròpia política de privacitat, i Idion no la pot llegir. Pots desactivar la còpia quan vulguis.",
+        "També pots exportar les teves dades en un fitxer i importar-lo de nou més endavant. Una exportació només va on tu decideixis desar-la o enviar-la."
+       ]
+      }
+     },
+     {
+      "id": "devicesAndSurfaces",
+      "title": {
+       "en": "Apple Watch, widgets and notifications",
+       "es": "Apple Watch, widgets y notificaciones",
+       "ca": "Apple Watch, ginys i notificacions"
+      },
+      "body": {
+       "en": [
+        "The Apple Watch app is a remote for the workout on your iPhone. The two exchange only what the watch needs to show the current set and rest, directly between your devices; notes, meals, body values, goals and Health data never travel to the watch.",
+        "Widgets and the workout Live Activity show a limited summary, such as your next session, today's calorie and protein totals or the current set, and you can choose a more generic level of detail in the app. Reminders and the rest-over alert are local notifications scheduled on your iPhone with generic text; Vetta does not use push notifications."
+       ],
+       "es": [
+        "La app del Apple Watch es un mando para el entreno de tu iPhone. Los dos intercambian solo lo que el reloj necesita para mostrar la serie y el descanso actuales, directamente entre tus dispositivos; las notas, comidas, valores corporales, objetivos y datos de Salud nunca viajan al reloj.",
+        "Los widgets y la Actividad en directo del entreno muestran un resumen limitado, como tu próxima sesión, las calorías y la proteína de hoy o la serie actual, y puedes elegir en la app un nivel de detalle más genérico. Los recordatorios y el aviso de fin de descanso son notificaciones locales programadas en tu iPhone con un texto genérico; Vetta no usa notificaciones push."
+       ],
+       "ca": [
+        "L'app de l'Apple Watch és un comandament per a l'entrenament del teu iPhone. Tots dos intercanvien només el que el rellotge necessita per mostrar la sèrie i el descans actuals, directament entre els teus dispositius; les notes, menjars, valors corporals, objectius i dades de Salut mai no viatgen al rellotge.",
+        "Els ginys i l'Activitat en directe de l'entrenament mostren un resum limitat, com la teva propera sessió, les calories i la proteïna d'avui o la sèrie actual, i pots triar a l'app un nivell de detall més genèric. Els recordatoris i l'avís de fi de descans són notificacions locals programades al teu iPhone amb un text genèric; Vetta no fa servir notificacions push."
+       ]
+      }
+     },
+     {
+      "id": "permissions",
+      "title": {
+       "en": "Device permissions",
+       "es": "Permisos del dispositivo",
+       "ca": "Permisos del dispositiu"
+      },
+      "body": {
+       "en": [
+        "Photos: only the photo you pick, when you choose one for a meal or a share card. Health: only the categories you allow. Notifications: only for the reminders and alerts you turn on. Vetta does not use your location, contacts, microphone or advertising identifier."
+       ],
+       "es": [
+        "Fotos: solo la foto que eliges, cuando eliges una para una comida o una tarjeta para compartir. Salud: solo las categorías que permites. Notificaciones: solo para los recordatorios y avisos que activas. Vetta no usa tu ubicación, contactos, micrófono ni identificador de publicidad."
+       ],
+       "ca": [
+        "Fotos: només la foto que tries, quan en tries una per a un menjar o una targeta per compartir. Salut: només les categories que permets. Notificacions: només per als recordatoris i avisos que actives. Vetta no fa servir la teva ubicació, contactes, micròfon ni identificador de publicitat."
+       ]
+      }
+     },
+     {
+      "id": "doNotCollect",
+      "title": {
+       "en": "What we do not collect",
+       "es": "Lo que no recogemos",
+       "ca": "El que no recollim"
+      },
+      "body": {
+       "en": [
+        "Idion does not collect any personal information through Vetta: not your name, email address, phone number, location, device identifiers, usage analytics or crash reports. Vetta has no ads, does not track you across other apps or websites, and does not sell or share personal information.",
+        "If you share a progress card, it goes only to the app or person you pick in the share sheet."
+       ],
+       "es": [
+        "Idion no recoge ninguna información personal a través de Vetta: ni tu nombre, correo electrónico, teléfono, ubicación, identificadores del dispositivo, analítica de uso ni informes de fallos. Vetta no tiene anuncios, no te rastrea en otras apps o webs y no vende ni comparte información personal.",
+        "Si compartes una tarjeta de progreso, solo va a la app o persona que eliges en el menú de compartir."
+       ],
+       "ca": [
+        "Idion no recull cap informació personal a través de Vetta: ni el teu nom, correu electrònic, telèfon, ubicació, identificadors del dispositiu, analítica d'ús ni informes d'errors. Vetta no té anuncis, no et rastreja en altres apps o webs i no ven ni comparteix informació personal.",
+        "Si comparteixes una targeta de progrés, només va a l'app o la persona que tries al menú de compartir."
+       ]
+      }
+     },
+     {
+      "id": "subscriptionsAndPayments",
+      "title": {
+       "en": "Subscriptions and payments",
+       "es": "Suscripciones y pagos",
+       "ca": "Subscripcions i pagaments"
+      },
+      "body": {
+       "en": [
+        "Vetta Membership is sold by Apple through the App Store. Apple handles the payment and we never see your card or banking details. Vetta checks your subscription with Apple's StoreKit on your device; it does not use any third-party subscription service, so no purchase information is sent to Idion."
+       ],
+       "es": [
+        "La Membresía Vetta la vende Apple a través del App Store. Apple gestiona el pago y nunca vemos los datos de tu tarjeta ni bancarios. Vetta comprueba tu suscripción con StoreKit de Apple en tu dispositivo; no usa ningún servicio de suscripciones de terceros, así que no se envía a Idion ninguna información de compra."
+       ],
+       "ca": [
+        "La Membresía Vetta la ven Apple a través de l'App Store. Apple gestiona el pagament i mai no veiem les dades de la teva targeta ni bancàries. Vetta comprova la teva subscripció amb StoreKit d'Apple al teu dispositiu; no fa servir cap servei de subscripcions de tercers, així que no s'envia a Idion cap informació de compra."
+       ]
+      }
+     },
+     {
+      "id": "thirdPartyServices",
+      "title": {
+       "en": "Service providers",
+       "es": "Proveedores de servicios",
+       "ca": "Proveïdors de serveis"
+      },
+      "body": {
+       "en": [
+        "Vetta relies only on Apple: the App Store and StoreKit for purchases, HealthKit for the Health data you allow, iCloud Drive for the optional copy, and Apple's on-device frameworks for notifications, widgets, the Apple Watch and meal photo reading. Apple processes information under its own privacy policy. We do not use advertising, analytics or data broker services."
+       ],
+       "es": [
+        "Vetta solo depende de Apple: el App Store y StoreKit para las compras, HealthKit para los datos de Salud que permites, iCloud Drive para la copia opcional, y los frameworks de Apple en el dispositivo para notificaciones, widgets, el Apple Watch y la lectura de fotos de comidas. Apple trata la información según su propia política de privacidad. No usamos servicios de publicidad, analítica ni intermediarios de datos."
+       ],
+       "ca": [
+        "Vetta només depèn d'Apple: l'App Store i StoreKit per a les compres, HealthKit per a les dades de Salut que permets, iCloud Drive per a la còpia opcional, i els frameworks d'Apple al dispositiu per a notificacions, ginys, l'Apple Watch i la lectura de fotos de menjars. Apple tracta la informació segons la seva pròpia política de privacitat. No fem servir serveis de publicitat, analítica ni intermediaris de dades."
+       ]
+      }
+     },
+     {
+      "id": "dataRetention",
+      "title": {
+       "en": "Data retention",
+       "es": "Conservación de datos",
+       "ca": "Conservació de dades"
+      },
+      "body": {
+       "en": [
+        "Your data stays on your iPhone, and in your iCloud Drive if you turned the copy on, for as long as you keep it. You can delete meals, workouts and entries in the app, delete all your data in Profile › Privacy & data, or delete the app to remove everything stored on that device. Meal photos are deleted as soon as the meal is saved or discarded."
+       ],
+       "es": [
+        "Tus datos se quedan en tu iPhone, y en tu iCloud Drive si activaste la copia, mientras los conserves. Puedes borrar comidas, entrenos y registros en la app, borrar todos tus datos en Perfil › Privacidad y datos, o eliminar la app para quitar todo lo guardado en ese dispositivo. Las fotos de comidas se borran en cuanto la comida se guarda o se descarta."
+       ],
+       "ca": [
+        "Les teves dades es queden al teu iPhone, i al teu iCloud Drive si vas activar la còpia, mentre les conservis. Pots esborrar menjars, entrenaments i registres a l'app, esborrar totes les teves dades a Perfil › Privacidad y datos, o eliminar l'app per treure tot el que hi ha desat en aquell dispositiu. Les fotos de menjars s'esborren tan bon punt el menjar es desa o es descarta."
+       ]
+      }
+     },
+     {
+      "id": "security",
+      "title": {
+       "en": "Security",
+       "es": "Seguridad",
+       "ca": "Seguretat"
+      },
+      "body": {
+       "en": [
+        "Data on your iPhone and Apple Watch is protected by Apple's data protection, and the iCloud Drive copy by Apple's iCloud security. Because Vetta has no servers that hold your data, there is no Vetta database that could be breached."
+       ],
+       "es": [
+        "Los datos de tu iPhone y tu Apple Watch están protegidos por la protección de datos de Apple, y la copia de iCloud Drive por la seguridad de iCloud de Apple. Como Vetta no tiene servidores con tus datos, no existe ninguna base de datos de Vetta que pueda sufrir una brecha."
+       ],
+       "ca": [
+        "Les dades del teu iPhone i el teu Apple Watch estan protegides per la protecció de dades d'Apple, i la còpia d'iCloud Drive per la seguretat d'iCloud d'Apple. Com que Vetta no té servidors amb les teves dades, no existeix cap base de dades de Vetta que pugui patir una bretxa."
+       ]
+      }
+     },
+     {
+      "id": "userRights",
+      "title": {
+       "en": "Your rights",
+       "es": "Tus derechos",
+       "ca": "Els teus drets"
+      },
+      "body": {
+       "en": [
+        "You control your data directly in the app: you can view, correct, export or delete it at any time, and withdraw Health access in the Health app. Depending on where you live, including the European Economic Area, the United Kingdom and California, you may also have rights to access, correct, delete or port information and to object to processing. As Idion holds no personal information from Vetta, these rights are exercised in the app; if you have any question, contact privacy@scriptiastories.com. You may also complain to your data protection authority, in Spain the Agencia Española de Protección de Datos."
+       ],
+       "es": [
+        "Controlas tus datos directamente en la app: puedes verlos, corregirlos, exportarlos o borrarlos cuando quieras, y retirar el acceso a Salud en la app Salud. Según dónde vivas, incluidos el Espacio Económico Europeo, el Reino Unido y California, también puedes tener derecho a acceder, rectificar, suprimir o portar información y a oponerte a su tratamiento. Como Idion no conserva información personal de Vetta, estos derechos se ejercen en la app; si tienes cualquier duda, escribe a privacy@scriptiastories.com. También puedes reclamar ante tu autoridad de protección de datos, en España la Agencia Española de Protección de Datos."
+       ],
+       "ca": [
+        "Controles les teves dades directament a l'app: pots veure-les, corregir-les, exportar-les o esborrar-les quan vulguis, i retirar l'accés a Salut a l'app Salut. Segons on visquis, inclosos l'Espai Econòmic Europeu, el Regne Unit i Califòrnia, també pots tenir dret a accedir, rectificar, suprimir o portar informació i a oposar-te al seu tractament. Com que Idion no conserva informació personal de Vetta, aquests drets s'exerceixen a l'app; si tens qualsevol dubte, escriu a privacy@scriptiastories.com. També pots reclamar davant la teva autoritat de protecció de dades, a Espanya l'Agencia Española de Protección de Datos."
+       ]
+      }
+     },
+     {
+      "id": "childrensPrivacy",
+      "title": {
+       "en": "Children's privacy",
+       "es": "Privacidad de los menores",
+       "ca": "Privacitat dels menors"
+      },
+      "body": {
+       "en": [
+        "Vetta is a training app for adults and teenagers training with care, and it is not directed at children under 13. Calorie and macro targets are only calculated for people aged 18 or over. We do not knowingly collect personal information from children."
+       ],
+       "es": [
+        "Vetta es una app de entrenamiento para adultos y adolescentes que entrenan con cuidado, y no está dirigida a menores de 13 años. Los objetivos de calorías y macros solo se calculan para mayores de 18 años. No recogemos a sabiendas información personal de menores."
+       ],
+       "ca": [
+        "Vetta és una app d'entrenament per a adults i adolescents que entrenen amb cura, i no està adreçada a menors de 13 anys. Els objectius de calories i macros només es calculen per a majors de 18 anys. No recollim conscientment informació personal de menors."
+       ]
+      }
+     },
+     {
+      "id": "changes",
+      "title": {
+       "en": "Changes to this policy",
+       "es": "Cambios en esta política",
+       "ca": "Canvis en aquesta política"
+      },
+      "body": {
+       "en": [
+        "If we change how Vetta handles information, we will update this page and the date above, and where the change is significant we will tell you in the app before it applies."
+       ],
+       "es": [
+        "Si cambiamos cómo trata Vetta la información, actualizaremos esta página y la fecha de arriba, y si el cambio es importante te lo diremos en la app antes de aplicarlo."
+       ],
+       "ca": [
+        "Si canviem com tracta Vetta la informació, actualitzarem aquesta pàgina i la data de dalt, i si el canvi és important t'ho direm a l'app abans d'aplicar-lo."
+       ]
+      }
+     },
+     {
+      "id": "contact",
+      "title": {
+       "en": "Contact",
+       "es": "Contacto",
+       "ca": "Contacte"
+      },
+      "body": {
+       "en": [
+        "Vetta is published by Idion, based in Spain. Questions about this policy: privacy@scriptiastories.com. Help with the app: support@scriptiastories.com."
+       ],
+       "es": [
+        "Vetta la publica Idion, con sede en España. Preguntas sobre esta política: privacy@scriptiastories.com. Ayuda con la app: support@scriptiastories.com."
+       ],
+       "ca": [
+        "Vetta la publica Idion, amb seu a Espanya. Preguntes sobre aquesta política: privacy@scriptiastories.com. Ajuda amb l'app: support@scriptiastories.com."
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "docKey": "terms",
+    "slug": "terms",
+    "lastUpdated": "2026-11-19",
+    "title": {
+     "en": "Vetta Terms of Use",
+     "es": "Condiciones de uso de Vetta",
+     "ca": "Condicions d'ús de Vetta"
+    },
+    "description": {
+     "en": "The licence agreement for the Vetta app: Membership, training and nutrition guidance, acceptable use and the App Store terms.",
+     "es": "El acuerdo de licencia de la app Vetta: Membresía, orientación de entrenamiento y nutrición, uso aceptable y condiciones del App Store.",
+     "ca": "L'acord de llicència de l'app Vetta: Membresía, orientació d'entrenament i nutrició, ús acceptable i condicions de l'App Store."
+    },
+    "sections": [
+     {
+      "id": "licenceScope",
+      "title": {
+       "en": "Licence and scope of use",
+       "es": "Licencia y alcance de uso",
+       "ca": "Llicència i abast d'ús"
+      },
+      "body": {
+       "en": [
+        "These Terms of Use are the end-user licence agreement between you and Idion for the Vetta app, including its Apple Watch app and widgets. By downloading or using Vetta, you accept them. Where these terms do not cover something, Apple's standard licensed application end user licence agreement (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) applies.",
+        "We grant you a personal, non-exclusive, non-transferable, revocable licence to use Vetta on Apple-branded devices that you own or control, subject to the Usage Rules in the Apple Media Services Terms and Conditions, including Family Sharing where it applies. You may not sell, rent, sublicense or redistribute Vetta, or copy, modify, decompile or reverse engineer it except where the law expressly allows."
+       ],
+       "es": [
+        "Estas Condiciones de uso son el acuerdo de licencia de usuario final entre tú e Idion para la app Vetta, incluidos su app para Apple Watch y sus widgets. Al descargar o usar Vetta, las aceptas. En lo que estas condiciones no cubran, se aplica el acuerdo de licencia estándar de Apple para apps con licencia (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).",
+        "Te concedemos una licencia personal, no exclusiva, intransferible y revocable para usar Vetta en dispositivos de Apple que tengas o controles, sujeta a las Reglas de uso de los Términos y condiciones de los Servicios multimedia de Apple, incluida En familia cuando corresponda. No puedes vender, alquilar, sublicenciar ni redistribuir Vetta, ni copiarla, modificarla, descompilarla o aplicarle ingeniería inversa salvo donde la ley lo permita expresamente."
+       ],
+       "ca": [
+        "Aquestes Condicions d'ús són l'acord de llicència d'usuari final entre tu i Idion per a l'app Vetta, incloses la seva app per a Apple Watch i els seus ginys. En descarregar o utilitzar Vetta, les acceptes. En el que aquestes condicions no cobreixin, s'aplica l'acord de llicència estàndard d'Apple per a apps amb llicència (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).",
+        "Et concedim una llicència personal, no exclusiva, intransferible i revocable per utilitzar Vetta en dispositius d'Apple que tinguis o controlis, subjecta a les Normes d'ús dels Termes i condicions dels Serveis multimèdia d'Apple, inclosa En família quan correspongui. No pots vendre, llogar, subllicenciar ni redistribuir Vetta, ni copiar-la, modificar-la, descompilar-la o aplicar-hi enginyeria inversa excepte on la llei ho permeti expressament."
+       ]
+      }
+     },
+     {
+      "id": "healthAndSafety",
+      "title": {
+       "en": "Training, nutrition and your health",
+       "es": "Entrenamiento, nutrición y tu salud",
+       "ca": "Entrenament, nutrició i la teva salut"
+      },
+      "body": {
+       "en": [
+        "Vetta offers general strength training and nutrition guidance, including suggested loads, timelines and calorie and macro targets calculated from standard formulas. It is not medical, dietary or physiotherapy advice, does not diagnose or treat any condition, and is not a substitute for a doctor, a registered dietitian or a qualified coach.",
+        "Talk to a doctor before starting or changing an exercise or eating plan, especially if you have a heart condition, high blood pressure, diabetes, an eating disorder or an injury, or if you are pregnant. Warm up, use correct technique and safe equipment, train with a spotter when lifting heavy, and stop immediately if you feel pain, dizziness or shortness of breath. Suggested loads are a starting point: you decide what is safe for you."
+       ],
+       "es": [
+        "Vetta ofrece orientación general de entrenamiento de fuerza y nutrición, incluidas cargas sugeridas, plazos y objetivos de calorías y macros calculados con fórmulas estándar. No es consejo médico, dietético ni de fisioterapia, no diagnostica ni trata ninguna condición y no sustituye a un médico, a un dietista-nutricionista ni a un entrenador cualificado.",
+        "Consulta a un médico antes de empezar o cambiar un plan de ejercicio o alimentación, sobre todo si tienes una afección cardíaca, hipertensión, diabetes, un trastorno de la conducta alimentaria o una lesión, o si estás embarazada. Calienta, usa una técnica correcta y material seguro, entrena con ayuda cuando levantes mucho peso y para de inmediato si sientes dolor, mareo o falta de aire. Las cargas sugeridas son un punto de partida: tú decides qué es seguro para ti."
+       ],
+       "ca": [
+        "Vetta ofereix orientació general d'entrenament de força i nutrició, incloses càrregues suggerides, terminis i objectius de calories i macros calculats amb fórmules estàndard. No és consell mèdic, dietètic ni de fisioteràpia, no diagnostica ni tracta cap condició i no substitueix un metge, un dietista-nutricionista ni un entrenador qualificat.",
+        "Consulta un metge abans de començar o canviar un pla d'exercici o alimentació, sobretot si tens una afecció cardíaca, hipertensió, diabetis, un trastorn de la conducta alimentària o una lesió, o si estàs embarassada. Escalfa, fes servir una tècnica correcta i material segur, entrena amb ajuda quan aixequis molt pes i atura't immediatament si sents dolor, mareig o falta d'aire. Les càrregues suggerides són un punt de partida: tu decideixes què és segur per a tu."
+       ]
+      }
+     },
+     {
+      "id": "subscriptions",
+      "title": {
+       "en": "Vetta Membership and payment",
+       "es": "Membresía Vetta y pago",
+       "ca": "Membresía Vetta i pagament"
+      },
+      "body": {
+       "en": [
+        "Using Vetta requires Vetta Membership, an auto-renewable subscription sold through the App Store in monthly and yearly plans, at the price and period shown before you confirm. The yearly plan may start with a free trial, offered once per Apple Account, and an introductory first-year price may be offered.",
+        "Payment is charged to your Apple Account when you confirm, or when a free trial ends. The subscription renews automatically at the same price and period unless you cancel it at least 24 hours before the end of the current period, and your account is charged for renewal within the 24 hours before it ends. Any unused part of a free trial is forfeited when you buy a subscription. You can manage or cancel it in your Apple Account settings. Refunds are handled by Apple under its policies. If your Membership ends, your data stays on your iPhone and you can still export or delete it."
+       ],
+       "es": [
+        "Para usar Vetta se necesita la Membresía Vetta, una suscripción de renovación automática que se vende en el App Store en planes mensual y anual, al precio y periodo que se muestran antes de confirmar. El plan anual puede empezar con una prueba gratuita, ofrecida una vez por cuenta de Apple, y puede ofrecerse un precio introductorio para el primer año.",
+        "El pago se carga en tu cuenta de Apple al confirmar, o cuando termina la prueba gratuita. La suscripción se renueva automáticamente al mismo precio y periodo salvo que la canceles al menos 24 horas antes del final del periodo, y la renovación se cobra en las 24 horas anteriores a su fin. La parte no usada de una prueba gratuita se pierde al comprar una suscripción. Puedes gestionarla o cancelarla en los ajustes de tu cuenta de Apple. Los reembolsos los gestiona Apple según sus políticas. Si tu Membresía termina, tus datos se quedan en tu iPhone y puedes seguir exportándolos o borrándolos."
+       ],
+       "ca": [
+        "Per fer servir Vetta cal la Membresía Vetta, una subscripció de renovació automàtica que es ven a l'App Store en plans mensual i anual, al preu i període que es mostren abans de confirmar. El pla anual pot començar amb una prova gratuïta, oferta una vegada per compte d'Apple, i es pot oferir un preu introductori per al primer any.",
+        "El pagament es carrega al teu compte d'Apple en confirmar, o quan acaba la prova gratuïta. La subscripció es renova automàticament al mateix preu i període si no la cancel·les com a mínim 24 hores abans del final del període, i la renovació es cobra en les 24 hores anteriors al seu final. La part no utilitzada d'una prova gratuïta es perd en comprar una subscripció. Pots gestionar-la o cancel·lar-la a la configuració del teu compte d'Apple. Els reemborsaments els gestiona Apple segons les seves polítiques. Si la teva Membresía acaba, les teves dades es queden al teu iPhone i pots continuar exportant-les o esborrant-les."
+       ]
+      }
+     },
+     {
+      "id": "yourContent",
+      "title": {
+       "en": "Your data and content",
+       "es": "Tus datos y contenido",
+       "ca": "Les teves dades i contingut"
+      },
+      "body": {
+       "en": [
+        "Workouts, meals, notes, photos and other data you add stay yours and stay on your devices and in your iCloud Drive if you turn the copy on. You are responsible for keeping a copy you need and for having the right to use any photo you add or share."
+       ],
+       "es": [
+        "Los entrenos, comidas, notas, fotos y demás datos que añades siguen siendo tuyos y se quedan en tus dispositivos y en tu iCloud Drive si activas la copia. Eres responsable de conservar la copia que necesites y de tener derecho a usar cualquier foto que añadas o compartas."
+       ],
+       "ca": [
+        "Els entrenaments, menjars, notes, fotos i altres dades que afegeixes continuen sent teus i es queden als teus dispositius i al teu iCloud Drive si actives la còpia. Ets responsable de conservar la còpia que necessitis i de tenir dret a utilitzar qualsevol foto que afegeixis o comparteixis."
+       ]
+      }
+     },
+     {
+      "id": "acceptableUse",
+      "title": {
+       "en": "Acceptable use",
+       "es": "Uso aceptable",
+       "ca": "Ús acceptable"
+      },
+      "body": {
+       "en": [
+        "Do not use Vetta in a way that breaks the law, harms others, or tries to get around its subscription, its security or Apple's platform rules."
+       ],
+       "es": [
+        "No uses Vetta de forma que incumpla la ley, perjudique a otras personas o intente saltarse su suscripción, su seguridad o las normas de la plataforma de Apple."
+       ],
+       "ca": [
+        "No facis servir Vetta de manera que incompleixi la llei, perjudiqui altres persones o intenti saltar-se la seva subscripció, la seva seguretat o les normes de la plataforma d'Apple."
+       ]
+      }
+     },
+     {
+      "id": "intellectualProperty",
+      "title": {
+       "en": "Intellectual property",
+       "es": "Propiedad intelectual",
+       "ca": "Propietat intel·lectual"
+      },
+      "body": {
+       "en": [
+        "Vetta, including its software, exercise and food catalogues, plans, design and branding, belongs to Idion or its licensors. If a third party claims that Vetta infringes their intellectual property, Idion, not Apple, is responsible for investigating, defending, settling and discharging that claim."
+       ],
+       "es": [
+        "Vetta, incluidos su software, catálogos de ejercicios y alimentos, planes, diseño y marca, pertenece a Idion o a sus licenciantes. Si un tercero alega que Vetta infringe su propiedad intelectual, Idion, y no Apple, es responsable de investigar, defender, resolver y liquidar esa reclamación."
+       ],
+       "ca": [
+        "Vetta, inclosos el seu programari, catàlegs d'exercicis i aliments, plans, disseny i marca, pertany a Idion o als seus llicenciants. Si un tercer al·lega que Vetta infringeix la seva propietat intel·lectual, Idion, i no Apple, és responsable d'investigar, defensar, resoldre i liquidar aquesta reclamació."
+       ]
+      }
+     },
+     {
+      "id": "disclaimers",
+      "title": {
+       "en": "Disclaimers and liability",
+       "es": "Exención de garantías y responsabilidad",
+       "ca": "Exempció de garanties i responsabilitat"
+      },
+      "body": {
+       "en": [
+        "Vetta is provided \"as is\". Every body responds differently, and timelines, suggested loads and nutrition values are estimates: we do not guarantee any particular result, and food values from the catalogue or a photo may be inaccurate. To the maximum extent permitted by law, Idion is not liable for injuries or for indirect, incidental or consequential damages arising from your use of Vetta. Nothing in these terms limits liability that cannot be limited by law, or the rights you have as a consumer under mandatory law."
+       ],
+       "es": [
+        "Vetta se ofrece \"tal cual\". Cada cuerpo responde de forma distinta, y los plazos, las cargas sugeridas y los valores nutricionales son estimaciones: no garantizamos ningún resultado concreto, y los valores de los alimentos del catálogo o de una foto pueden no ser exactos. En la máxima medida permitida por la ley, Idion no responde de lesiones ni de daños indirectos, incidentales o consecuentes derivados del uso de Vetta. Nada de estas condiciones limita la responsabilidad que la ley no permite limitar, ni los derechos que tengas como consumidor según la ley imperativa."
+       ],
+       "ca": [
+        "Vetta s'ofereix \"tal com és\". Cada cos respon de manera diferent, i els terminis, les càrregues suggerides i els valors nutricionals són estimacions: no garantim cap resultat concret, i els valors dels aliments del catàleg o d'una foto poden no ser exactes. En la màxima mesura permesa per la llei, Idion no respon de lesions ni de danys indirectes, incidentals o conseqüents derivats de l'ús de Vetta. Res d'aquestes condicions limita la responsabilitat que la llei no permet limitar, ni els drets que tinguis com a consumidor segons la llei imperativa."
+       ]
+      }
+     },
+     {
+      "id": "appStoreTerms",
+      "title": {
+       "en": "App Store terms",
+       "es": "Condiciones del App Store",
+       "ca": "Condicions de l'App Store"
+      },
+      "body": {
+       "en": [
+        "These terms are between you and Idion only, not Apple, and Apple is not responsible for Vetta or its content. Apple has no obligation to provide maintenance or support for Vetta. If Vetta fails to conform to any applicable warranty, you may notify Apple, and Apple may refund the purchase price, if any; Apple has no other warranty obligation.",
+        "Apple is not responsible for any claims relating to Vetta, including product liability claims, claims that it fails to meet legal or regulatory requirements, or consumer protection claims, including in connection with HealthKit. Apple and its subsidiaries are third-party beneficiaries of these terms and may enforce them against you.",
+        "You confirm that you are not located in a country subject to a U.S. Government embargo or designated as a \"terrorist supporting\" country, and that you are not on any U.S. Government list of prohibited or restricted parties. You must also comply with applicable third-party terms, such as your wireless data plan."
+       ],
+       "es": [
+        "Estas condiciones son solo entre tú e Idion, no con Apple, y Apple no es responsable de Vetta ni de su contenido. Apple no tiene obligación de prestar mantenimiento ni soporte para Vetta. Si Vetta no cumple alguna garantía aplicable, puedes notificarlo a Apple, que podrá reembolsar el precio de compra, si lo hubo; Apple no tiene ninguna otra obligación de garantía.",
+        "Apple no es responsable de ninguna reclamación relacionada con Vetta, incluidas reclamaciones por responsabilidad de producto, por incumplir requisitos legales o normativos o de protección del consumidor, también en relación con HealthKit. Apple y sus filiales son terceros beneficiarios de estas condiciones y pueden exigirte su cumplimiento.",
+        "Confirmas que no te encuentras en un país sujeto a embargo del Gobierno de EE. UU. o designado como país que \"apoya el terrorismo\", y que no figuras en ninguna lista del Gobierno de EE. UU. de partes prohibidas o restringidas. También debes cumplir las condiciones de terceros aplicables, como tu plan de datos móviles."
+       ],
+       "ca": [
+        "Aquestes condicions són només entre tu i Idion, no amb Apple, i Apple no és responsable de Vetta ni del seu contingut. Apple no té l'obligació de prestar manteniment ni suport per a Vetta. Si Vetta no compleix alguna garantia aplicable, pots notificar-ho a Apple, que podrà reemborsar el preu de compra, si n'hi va haver; Apple no té cap altra obligació de garantia.",
+        "Apple no és responsable de cap reclamació relacionada amb Vetta, incloses reclamacions per responsabilitat de producte, per incomplir requisits legals o normatius o de protecció del consumidor, també en relació amb HealthKit. Apple i les seves filials són tercers beneficiaris d'aquestes condicions i te'n poden exigir el compliment.",
+        "Confirmes que no et trobes en un país subjecte a embargament del Govern dels EUA o designat com a país que \"dona suport al terrorisme\", i que no figures en cap llista del Govern dels EUA de parts prohibides o restringides. També has de complir les condicions de tercers aplicables, com el teu pla de dades mòbils."
+       ]
+      }
+     },
+     {
+      "id": "termination",
+      "title": {
+       "en": "Termination and changes",
+       "es": "Terminación y cambios",
+       "ca": "Finalització i canvis"
+      },
+      "body": {
+       "en": [
+        "You can stop using Vetta at any time by deleting the app and cancelling your Membership. We may update Vetta and these terms; material changes will be shown in the app or on this page before they apply."
+       ],
+       "es": [
+        "Puedes dejar de usar Vetta cuando quieras borrando la app y cancelando tu Membresía. Podemos actualizar Vetta y estas condiciones; los cambios importantes se mostrarán en la app o en esta página antes de aplicarse."
+       ],
+       "ca": [
+        "Pots deixar d'utilitzar Vetta quan vulguis esborrant l'app i cancel·lant la teva Membresía. Podem actualitzar Vetta i aquestes condicions; els canvis importants es mostraran a l'app o en aquesta pàgina abans d'aplicar-se."
+       ]
+      }
+     },
+     {
+      "id": "governingLaw",
+      "title": {
+       "en": "Governing law",
+       "es": "Ley aplicable",
+       "ca": "Llei aplicable"
+      },
+      "body": {
+       "en": [
+        "These terms are governed by the laws of Spain. If you are a consumer resident in the European Union, you keep the protection of the mandatory laws of your country and may bring proceedings before its courts."
+       ],
+       "es": [
+        "Estas condiciones se rigen por las leyes de España. Si eres consumidor residente en la Unión Europea, conservas la protección de las leyes imperativas de tu país y puedes acudir a sus tribunales."
+       ],
+       "ca": [
+        "Aquestes condicions es regeixen per les lleis d'Espanya. Si ets consumidor resident a la Unió Europea, conserves la protecció de les lleis imperatives del teu país i pots acudir als seus tribunals."
+       ]
+      }
+     },
+     {
+      "id": "whoWeAre",
+      "title": {
+       "en": "Who we are and how to reach us",
+       "es": "Quiénes somos y cómo contactarnos",
+       "ca": "Qui som i com contactar-nos"
+      },
+      "body": {
+       "en": [
+        "Vetta is published by Idion, based in Spain. For help with the app, contact support@scriptiastories.com. For questions about these terms, contact legal@scriptiastories.com."
+       ],
+       "es": [
+        "Vetta la publica Idion, con sede en España. Para ayuda con la app, escribe a support@scriptiastories.com. Para preguntas sobre estas condiciones, escribe a legal@scriptiastories.com."
+       ],
+       "ca": [
+        "Vetta la publica Idion, amb seu a Espanya. Per a ajuda amb l'app, escriu a support@scriptiastories.com. Per a preguntes sobre aquestes condicions, escriu a legal@scriptiastories.com."
+       ]
+      }
+     }
+    ],
+    "labelKey": "termsEula"
+   },
+   {
+    "docKey": "contact",
+    "slug": "contact",
+    "lastUpdated": "2026-11-19",
+    "title": {
+     "en": "Contact Vetta",
+     "es": "Contacto de Vetta",
+     "ca": "Contacte de Vetta"
+    },
+    "description": {
+     "en": "How to get help with Vetta, manage your Membership or reach the team behind it.",
+     "es": "Cómo conseguir ayuda con Vetta, gestionar tu Membresía o contactar con el equipo.",
+     "ca": "Com aconseguir ajuda amb Vetta, gestionar la teva Membresía o contactar amb l'equip."
+    },
+    "sections": [
+     {
+      "id": "support",
+      "title": {
+       "en": "App support",
+       "es": "Soporte de la app",
+       "ca": "Suport de l'app"
+      },
+      "body": {
+       "en": [
+        "For help using Vetta, contact support@scriptiastories.com. Tell us your iPhone model, iOS version, the Vetta version shown at the bottom of Profile and what happened, and we will get back to you. Please do not send health details we do not need."
+       ],
+       "es": [
+        "Para ayuda con Vetta, escribe a support@scriptiastories.com. Indícanos el modelo de tu iPhone, la versión de iOS, la versión de Vetta que aparece al final de Perfil y qué ha pasado, y te responderemos. Por favor, no nos envíes datos de salud que no necesitemos."
+       ],
+       "ca": [
+        "Per a ajuda amb Vetta, escriu a support@scriptiastories.com. Indica'ns el model del teu iPhone, la versió d'iOS, la versió de Vetta que apareix al final de Perfil i què ha passat, i et respondrem. Si us plau, no ens enviïs dades de salut que no necessitem."
+       ]
+      }
+     },
+     {
+      "id": "subscriptions",
+      "title": {
+       "en": "Membership and refunds",
+       "es": "Membresía y reembolsos",
+       "ca": "Membresía i reemborsaments"
+      },
+      "body": {
+       "en": [
+        "Vetta Membership is billed by Apple. To cancel or change it, open Settings on your iPhone, tap your name, then Subscriptions. To ask for a refund, visit reportaproblem.apple.com. To restore your Membership on a new iPhone, open Vetta and tap Restore purchases on the Membership screen."
+       ],
+       "es": [
+        "La Membresía Vetta la cobra Apple. Para cancelarla o cambiarla, abre Ajustes en tu iPhone, toca tu nombre y luego Suscripciones. Para pedir un reembolso, visita reportaproblem.apple.com. Para restaurar tu Membresía en un iPhone nuevo, abre Vetta y toca Restaurar compras en la pantalla de Membresía."
+       ],
+       "ca": [
+        "La Membresía Vetta la cobra Apple. Per cancel·lar-la o canviar-la, obre Configuració al teu iPhone, toca el teu nom i després Subscripcions. Per demanar un reemborsament, visita reportaproblem.apple.com. Per restaurar la teva Membresía en un iPhone nou, obre Vetta i toca Restaurar compras a la pantalla de Membresía."
+       ]
+      }
+     },
+     {
+      "id": "privacy",
+      "title": {
+       "en": "Privacy requests",
+       "es": "Solicitudes de privacidad",
+       "ca": "Sol·licituds de privacitat"
+      },
+      "body": {
+       "en": [
+        "For questions about our Privacy Policy or your rights, contact privacy@scriptiastories.com."
+       ],
+       "es": [
+        "Para preguntas sobre nuestra Política de privacidad o tus derechos, escribe a privacy@scriptiastories.com."
+       ],
+       "ca": [
+        "Per a preguntes sobre la nostra Política de privacitat o els teus drets, escriu a privacy@scriptiastories.com."
+       ]
+      }
+     },
+     {
+      "id": "security",
+      "title": {
+       "en": "Security disclosures",
+       "es": "Avisos de seguridad",
+       "ca": "Avisos de seguretat"
+      },
+      "body": {
+       "en": [
+        "If you have found a security vulnerability in Vetta, please report it to security@scriptiastories.com rather than disclosing it publicly."
+       ],
+       "es": [
+        "Si has encontrado una vulnerabilidad de seguridad en Vetta, comunícala a security@scriptiastories.com en lugar de hacerla pública."
+       ],
+       "ca": [
+        "Si has trobat una vulnerabilitat de seguretat a Vetta, comunica-la a security@scriptiastories.com en lloc de fer-la pública."
+       ]
+      }
+     },
+     {
+      "id": "legal",
+      "title": {
+       "en": "Legal",
+       "es": "Legal",
+       "ca": "Legal"
+      },
+      "body": {
+       "en": [
+        "For legal enquiries related to Vetta, contact legal@scriptiastories.com."
+       ],
+       "es": [
+        "Para consultas legales relacionadas con Vetta, escribe a legal@scriptiastories.com."
+       ],
+       "ca": [
+        "Per a consultes legals relacionades amb Vetta, escriu a legal@scriptiastories.com."
+       ]
+      }
+     },
+     {
+      "id": "responseTime",
+      "title": {
+       "en": "Response time and languages",
+       "es": "Tiempo de respuesta e idiomas",
+       "ca": "Temps de resposta i idiomes"
+      },
+      "body": {
+       "en": [
+        "We aim to reply within a few business days, in English, Spanish or Catalan. Privacy and security requests are prioritised."
+       ],
+       "es": [
+        "Intentamos responder en pocos días laborables, en inglés, español o catalán. Las solicitudes de privacidad y seguridad tienen prioridad."
+       ],
+       "ca": [
+        "Intentem respondre en pocs dies laborables, en anglès, castellà o català. Les sol·licituds de privacitat i seguretat tenen prioritat."
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "docKey": "dataDeletion",
+    "slug": "data-deletion",
+    "lastUpdated": "2026-11-19",
+    "title": {
+     "en": "Delete your Vetta data",
+     "es": "Eliminar tus datos de Vetta",
+     "ca": "Eliminar les teves dades de Vetta"
+    },
+    "description": {
+     "en": "How to delete your workouts, meals, body data and copies from Vetta, your iCloud Drive and Apple Health.",
+     "es": "Cómo borrar tus entrenos, comidas, datos corporales y copias de Vetta, de tu iCloud Drive y de Salud de Apple.",
+     "ca": "Com esborrar els teus entrenaments, menjars, dades corporals i còpies de Vetta, del teu iCloud Drive i de Salut d'Apple."
+    },
+    "sections": [
+     {
+      "id": "inApp",
+      "title": {
+       "en": "Delete in the app",
+       "es": "Borrar desde la app",
+       "ca": "Esborrar des de l'app"
+      },
+      "body": {
+       "en": [
+        "Vetta has no account, so there is nothing to close. To delete everything Vetta keeps on your iPhone, open Profile › Privacy & data and tap Delete all my data. You can also delete single meals, workouts and weight entries where they appear, or delete all meal data from the nutrition settings. Deleting the app also removes everything stored on that iPhone and its Apple Watch app."
+       ],
+       "es": [
+        "Vetta no tiene cuenta, así que no hay nada que cerrar. Para borrar todo lo que Vetta guarda en tu iPhone, abre Perfil › Privacidad y datos y toca Borrar todos mis datos. También puedes borrar comidas, entrenos o registros de peso sueltos donde aparecen, o borrar todos los datos de comidas desde los ajustes de nutrición. Eliminar la app también quita todo lo guardado en ese iPhone y en su app del Apple Watch."
+       ],
+       "ca": [
+        "Vetta no té compte, així que no hi ha res a tancar. Per esborrar tot el que Vetta desa al teu iPhone, obre Perfil › Privacidad y datos i toca Borrar todos mis datos. També pots esborrar menjars, entrenaments o registres de pes solts on apareixen, o esborrar totes les dades de menjars des de la configuració de nutrició. Eliminar l'app també treu tot el que hi ha desat en aquell iPhone i a la seva app de l'Apple Watch."
+       ]
+      }
+     },
+     {
+      "id": "iCloud",
+      "title": {
+       "en": "Delete your iCloud Drive copy",
+       "es": "Borrar la copia de iCloud Drive",
+       "ca": "Esborrar la còpia d'iCloud Drive"
+      },
+      "body": {
+       "en": [
+        "If you turned on the iCloud Drive copy, turn it off in Profile › Privacy & data. To remove the copy itself, open the Files app, go to iCloud Drive and delete Vetta's folder, or open Settings, tap your name, then iCloud, Manage Account Storage (or Manage Storage), choose Vetta and delete its data."
+       ],
+       "es": [
+        "Si activaste la copia en iCloud Drive, desactívala en Perfil › Privacidad y datos. Para quitar la copia en sí, abre la app Archivos, ve a iCloud Drive y borra la carpeta de Vetta, o abre Ajustes, toca tu nombre, luego iCloud, Gestionar almacenamiento, elige Vetta y elimina sus datos."
+       ],
+       "ca": [
+        "Si vas activar la còpia a iCloud Drive, desactiva-la a Perfil › Privacidad y datos. Per treure la còpia en si, obre l'app Fitxers, ves a iCloud Drive i esborra la carpeta de Vetta, o obre Configuració, toca el teu nom, després iCloud, Gestionar l'emmagatzematge, tria Vetta i elimina'n les dades."
+       ]
+      }
+     },
+     {
+      "id": "appleHealth",
+      "title": {
+       "en": "Apple Health",
+       "es": "Salud de Apple",
+       "ca": "Salut d'Apple"
+      },
+      "body": {
+       "en": [
+        "Vetta never writes to Health, so it has added nothing there to delete. To stop Vetta reading Health data, open the Health app, tap your profile, then Apps, choose Vetta and turn off the categories you no longer want to share."
+       ],
+       "es": [
+        "Vetta nunca escribe en Salud, así que no ha añadido nada que borrar. Para que Vetta deje de leer datos de Salud, abre la app Salud, toca tu perfil, luego Apps, elige Vetta y desactiva las categorías que ya no quieras compartir."
+       ],
+       "ca": [
+        "Vetta mai no escriu a Salut, així que no hi ha afegit res per esborrar. Perquè Vetta deixi de llegir dades de Salut, obre l'app Salut, toca el teu perfil, després Apps, tria Vetta i desactiva les categories que ja no vulguis compartir."
+       ]
+      }
+     },
+     {
+      "id": "whatWeHold",
+      "title": {
+       "en": "What Idion holds",
+       "es": "Qué conserva Idion",
+       "ca": "Què conserva Idion"
+      },
+      "body": {
+       "en": [
+        "Idion holds no personal information from Vetta: there is no account, server or subscription provider that could keep a record about you. Apple keeps its own purchase records under its policies. If you emailed us, you can ask privacy@scriptiastories.com to delete that conversation."
+       ],
+       "es": [
+        "Idion no conserva información personal de Vetta: no hay cuenta, servidor ni proveedor de suscripciones que pueda guardar un registro sobre ti. Apple conserva sus propios registros de compra según sus políticas. Si nos escribiste, puedes pedir a privacy@scriptiastories.com que borremos esa conversación."
+       ],
+       "ca": [
+        "Idion no conserva informació personal de Vetta: no hi ha compte, servidor ni proveïdor de subscripcions que pugui desar un registre sobre tu. Apple conserva els seus propis registres de compra segons les seves polítiques. Si ens vas escriure, pots demanar a privacy@scriptiastories.com que esborrem aquella conversa."
+       ]
+      }
+     },
+     {
+      "id": "responseProcess",
+      "title": {
+       "en": "Response time",
+       "es": "Plazo de respuesta",
+       "ca": "Termini de resposta"
+      },
+      "body": {
+       "en": [
+        "Deletion in the app is immediate. We answer email deletion requests within 30 days."
+       ],
+       "es": [
+        "El borrado en la app es inmediato. Respondemos las solicitudes de eliminación por correo en un plazo de 30 días."
+       ],
+       "ca": [
+        "L'esborrat a l'app és immediat. Responem les sol·licituds d'eliminació per correu en un termini de 30 dies."
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+}
