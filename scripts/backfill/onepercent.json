@@ -1,0 +1,120 @@
+{
+  "_readme": "OnePercent iOS release. Publish with scripts/publish-backfill.ts onepercent.",
+  "betSlug": "onepercent",
+  "slug": "onepercent",
+  "accent": "auto-3",
+  "status": "teaser",
+  "supportEmail": "support@scriptiastories.com",
+  "externalRunId": "2026-W53-onepercent-legal",
+  "legalDir": "scripts/backfill/onepercent",
+  "legalPayload": "scripts/backfill/onepercent/product-legal.payload.json",
+  "badges": [],
+  "product": {
+    "name": {
+      "en": "OnePercent",
+      "es": "OnePercent",
+      "ca": "OnePercent"
+    },
+    "tagline": {
+      "en": "Set daily goals, earn breaks and grow a companion on your iPhone.",
+      "es": "Fija metas diarias, gana descansos y cuida a tu compañero en el iPhone.",
+      "ca": "Fixa objectius diaris, guanya pauses i cuida el teu company a l’iPhone."
+    },
+    "cardDescription": {
+      "en": "Set daily goals, earn breaks and grow a companion on your iPhone.",
+      "es": "Fija metas diarias, gana descansos y cuida a tu compañero en el iPhone.",
+      "ca": "Fixa objectius diaris, guanya pauses i cuida el teu company a l’iPhone."
+    },
+    "hero": {
+      "title": {
+        "en": "A walk before a scroll",
+        "es": "Un paseo antes de mirar el móvil",
+        "ca": "Un passeig abans de mirar el mòbil"
+      },
+      "description": {
+        "en": "Choose the apps that interrupt your day. Finish a goal to earn a short break, or set a daily limit. Your companion grows as you follow through.",
+        "es": "Elige las apps que interrumpen tu día. Completa una meta para ganar un descanso o fija un límite diario. Tu compañero crece contigo.",
+        "ca": "Tria les apps que interrompen el teu dia. Completa un objectiu per guanyar una pausa o fixa un límit diari. El teu company creix amb tu."
+      }
+    },
+    "features": [
+      {
+        "id": "goals",
+        "title": {
+          "en": "Pick a small goal",
+          "es": "Elige una meta pequeña",
+          "ca": "Tria un objectiu petit"
+        },
+        "description": {
+          "en": "Track a habit by counting repetitions or timing a focus session.",
+          "es": "Cuenta repeticiones o usa el temporizador de concentración.",
+          "ca": "Compta repeticions o fes servir el temporitzador de concentració."
+        }
+      },
+      {
+        "id": "limits",
+        "title": {
+          "en": "Choose when to pause",
+          "es": "Decide cuándo parar",
+          "ca": "Decideix quan parar"
+        },
+        "description": {
+          "en": "Use Screen Time to set limits for the apps you choose.",
+          "es": "Usa Tiempo de uso para limitar las apps que elijas.",
+          "ca": "Fes servir Temps d’ús per limitar les apps que triïs."
+        }
+      },
+      {
+        "id": "widget",
+        "title": {
+          "en": "Watch your companion grow",
+          "es": "Mira crecer a tu compañero",
+          "ca": "Mira com creix el teu company"
+        },
+        "description": {
+          "en": "Check your streak and next goal in the widget.",
+          "es": "Consulta tu racha y tu próxima meta en el widget.",
+          "ca": "Consulta la ratxa i el proper objectiu al giny."
+        }
+      }
+    ],
+    "seo": {
+      "title": {
+        "en": "OnePercent | Goals and Screen Time",
+        "es": "OnePercent | Metas y Tiempo de uso",
+        "ca": "OnePercent | Objectius i Temps d’ús"
+      },
+      "description": {
+        "en": "Choose the apps that interrupt your day. Finish a goal to earn a short break, or set a daily limit. Your companion grows as you follow through.",
+        "es": "Elige las apps que interrumpen tu día. Completa una meta para ganar un descanso o fija un límite diario. Tu compañero crece contigo.",
+        "ca": "Tria les apps que interrompen el teu dia. Completa un objectiu per guanyar una pausa o fixa un límit diari. El teu company creix amb tu."
+      }
+    }
+  },
+  "page": {
+    "overview": {
+      "title": {
+        "en": "A walk before a scroll",
+        "es": "Un paseo antes de mirar el móvil",
+        "ca": "Un passeig abans de mirar el mòbil"
+      },
+      "body": {
+        "en": "Choose the apps that interrupt your day. Finish a goal to earn a short break, or set a daily limit. Your companion grows as you follow through.",
+        "es": "Elige las apps que interrumpen tu día. Completa una meta para ganar un descanso o fija un límite diario. Tu compañero crece contigo.",
+        "ca": "Tria les apps que interrompen el teu dia. Completa un objectiu per guanyar una pausa o fixa un límit diari. El teu company creix amb tu."
+      }
+    },
+    "statusBlock": {
+      "title": {
+        "en": "Availability",
+        "es": "Disponibilidad",
+        "ca": "Disponibilitat"
+      },
+      "body": {
+        "en": "We are preparing OnePercent for its first iPhone release.",
+        "es": "Estamos preparando la primera versión de OnePercent para iPhone.",
+        "ca": "Preparem la primera versió de OnePercent per a iPhone."
+      }
+    }
+  }
+}
