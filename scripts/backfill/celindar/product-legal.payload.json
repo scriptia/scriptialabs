@@ -152,18 +152,15 @@
             "body": {
               "en": [
                 "Apple processes information under its own policies when you use iOS permissions, EventKit, Keychain, widgets, Shortcuts, or the share sheet. Google processes information under its own policies when you voluntarily connect Google Calendar.",
-                "Google data is not sold, used for advertising, transferred to data brokers, or used to train generalized artificial-intelligence models. Idion does not read it unless you deliberately provide it in a support request. Celindar's use of Google data is limited to the user-facing calendar features described here.",
-                "Apple processes Celindar Pro purchases. Celindar uses StoreKit on your device to check whether Pro is active and to restore purchases. Idion does not receive your card or bank details. Apple may provide sales and subscription reports through App Store Connect."
+                "Google data is not sold, used for advertising, transferred to data brokers, or used to train generalized artificial-intelligence models. Idion does not read it unless you deliberately provide it in a support request. Celindar's use of Google data is limited to the user-facing calendar features described here."
               ],
               "es": [
                 "Apple procesa información según sus propias políticas cuando usas permisos de iOS, EventKit, Llavero, widgets, Atajos o la hoja de compartir. Google procesa información según sus políticas cuando conectas voluntariamente Google Calendar.",
-                "Los datos de Google no se venden, no se usan para publicidad, no se transfieren a intermediarios ni para entrenar modelos de IA generalizados. Idion no los lee salvo que los proporciones deliberadamente en una solicitud de soporte. El uso de datos de Google se limita a las funciones de calendario descritas aquí.",
-                "Apple procesa las compras de Celindar Pro. Celindar utiliza StoreKit en tu dispositivo para comprobar si Pro está activo y restaurar compras. Idion no recibe los datos de tu tarjeta o cuenta bancaria. Apple puede facilitar informes de ventas y suscripciones a través de App Store Connect."
+                "Los datos de Google no se venden, no se usan para publicidad, no se transfieren a intermediarios ni para entrenar modelos de IA generalizados. Idion no los lee salvo que los proporciones deliberadamente en una solicitud de soporte. El uso de datos de Google se limita a las funciones de calendario descritas aquí."
               ],
               "ca": [
                 "Apple processa informació segons les seves polítiques quan fas servir permisos d'iOS, EventKit, Clauer, ginys, Dreceres o el full de compartir. Google processa informació segons les seves polítiques quan connectes voluntàriament Google Calendar.",
-                "Les dades de Google no es venen, no s'utilitzen per a publicitat, no es transfereixen a intermediaris ni per entrenar models d'IA generalitzats. Idion no les llegeix tret que les proporcionis deliberadament en una sol·licitud de suport. L'ús de dades de Google es limita a les funcions de calendari descrites aquí.",
-                "Apple processa les compres de Celindar Pro. Celindar utilitza StoreKit al dispositiu per comprovar si Pro està actiu i restaurar compres. Idion no rep les dades de la targeta ni del compte bancari. Apple pot facilitar informes de vendes i subscripcions a través d’App Store Connect."
+                "Les dades de Google no es venen, no s'utilitzen per a publicitat, no es transfereixen a intermediaris ni per entrenar models d'IA generalitzats. Idion no les llegeix tret que les proporcionis deliberadament en una sol·licitud de suport. L'ús de dades de Google es limita a les funcions de calendari descrites aquí."
               ]
             }
           },
@@ -340,25 +337,6 @@
               "ca": [
                 "Aquests Termes són l'acord de llicència d'usuari final entre tu i Idion per a Celindar. Et concedim una llicència personal, no exclusiva, intransferible i revocable per usar Celindar en dispositius que posseeixis o controlis, d'acord amb les regles de la botiga.",
                 "No pots vendre, llogar, sublicenciar, redistribuir, copiar, modificar, descompilar ni aplicar enginyeria inversa a Celindar excepte quan la llei ho permeti expressament."
-              ]
-            }
-          },
-          {
-            "id": "celindarPro",
-            "title": {
-              "en": "Celindar Pro subscriptions",
-              "es": "Suscripciones a Celindar Pro",
-              "ca": "Subscripcions a Celindar Pro"
-            },
-            "body": {
-              "en": [
-                "Celindar Pro is optional. Before you confirm, Apple shows the price, the weekly or yearly billing period and any trial offer. Apple charges your Apple Account when you confirm a paid plan or when an eligible free trial ends. The subscription renews automatically unless you cancel. To manage or cancel it, open Settings on your iPhone, tap your name, then Subscriptions and Celindar. Cancel a trial at least 24 hours before it ends to avoid a charge. Deleting the app does not cancel a subscription. Use Restore purchases in the app with the same Apple Account to recover access."
-              ],
-              "es": [
-                "Celindar Pro es opcional. Antes de confirmar, Apple muestra el precio, el periodo semanal o anual y cualquier oferta de prueba. Apple cobra en tu cuenta de Apple al confirmar el plan de pago o al terminar la prueba gratuita. La suscripción se renueva automáticamente hasta que la canceles. Para gestionarla o cancelarla, abre Ajustes en el iPhone, toca tu nombre y elige Suscripciones y Celindar. Cancela la prueba al menos 24 horas antes de que termine para evitar el cobro. Eliminar la app no cancela la suscripción. Para recuperar el acceso, usa Restaurar compras en la app con la misma cuenta de Apple."
-              ],
-              "ca": [
-                "Celindar Pro és opcional. Abans de confirmar, Apple mostra el preu, el període setmanal o anual i les ofertes de prova. Apple cobra al teu compte d’Apple en confirmar el pla de pagament o quan acaba la prova gratuïta. La subscripció es renova automàticament fins que la cancel·lis. Per gestionar-la o cancel·lar-la, obre els ajustos de l’iPhone, toca el teu nom i tria Subscripcions i Celindar. Cancel·la la prova almenys 24 hores abans que acabi per evitar el cobrament. Eliminar l’app no cancel·la la subscripció. Per recuperar l’accés, fes servir Restaura les compres a l’app amb el mateix compte d’Apple."
               ]
             }
           },
@@ -694,17 +672,17 @@
               "en": [
                 "For help using Celindar, email support@scriptiastories.com and include the app version, iOS version, device model, and feature involved.",
                 "For a missing calendar, check calendar permissions and the visibility switch for that calendar. For a stale widget, open Celindar once and add the widget again. If a wallpaper stops updating, run the shortcut manually and check the last successful run on the Wallpaper screen.",
-                "For Celindar Pro, check your Apple Account subscriptions and tap Restore purchases on the Pro screen. Never email payment details, sign-in codes or backup files."
+                "Never email payment details, sign-in codes or backup files."
               ],
               "es": [
                 "Para ayuda con Celindar, escribe a support@scriptiastories.com e incluye versión de la app, versión de iOS, modelo y función implicada.",
                 "Si falta un calendario, comprueba los permisos y su visibilidad. Si un widget no se actualiza, abre Celindar y vuelve a añadirlo. Si el fondo deja de actualizarse, ejecuta el atajo manualmente y consulta la última ejecución correcta en la pantalla de fondos.",
-                "Para Celindar Pro, revisa las suscripciones de tu cuenta de Apple y pulsa Restaurar compras en la pantalla Pro. Nunca envíes por correo datos de pago, códigos de acceso ni copias de seguridad."
+                "Nunca envíes por correo datos de pago, códigos de acceso ni copias de seguridad."
               ],
               "ca": [
                 "Per obtenir ajuda amb Celindar, escriu a support@scriptiastories.com i inclou la versió de l'app, versió d'iOS, model i funció implicada.",
                 "Si falta un calendari, comprova els permisos i la visibilitat. Si un giny no s’actualitza, obre Celindar i torna’l a afegir. Si el fons deixa d’actualitzar-se, executa la drecera manualment i consulta la darrera execució correcta a la pantalla de fons.",
-                "Per a Celindar Pro, revisa les subscripcions del compte d’Apple i toca Restaura les compres a la pantalla Pro. No enviïs mai per correu dades de pagament, codis d’accés ni còpies de seguretat."
+                "No enviïs mai per correu dades de pagament, codis d’accés ni còpies de seguretat."
               ]
             }
           },
