@@ -1,0 +1,922 @@
+{
+  "runId": "2026-W53-celindar-ios",
+  "slug": "celindar",
+  "supportEmail": "support@scriptiastories.com",
+  "legal": {
+    "documents": [
+      {
+        "docKey": "privacy",
+        "slug": "privacy",
+        "lastUpdated": "2026-12-30",
+        "title": {
+          "en": "Celindar Privacy Policy",
+          "es": "Política de privacidad de Celindar",
+          "ca": "Política de privadesa de Celindar"
+        },
+        "description": {
+          "en": "How Celindar handles information on your device and when you connect a calendar.",
+          "es": "Cómo gestiona Celindar la información de tu dispositivo y de los calendarios conectados.",
+          "ca": "Com gestiona Celindar la informació del teu dispositiu i dels calendaris connectats."
+        },
+        "sections": [
+          {
+            "id": "introduction",
+            "title": {
+              "en": "Introduction",
+              "es": "Introducción",
+              "ca": "Introducció"
+            },
+            "body": {
+              "en": [
+                "This Privacy Policy explains how Celindar, a local-first calendar and task planner developed by Idion, handles information. It applies to the Celindar iOS app, not to other Idion products."
+              ],
+              "es": [
+                "Esta Política de privacidad explica cómo Celindar, un planificador local de calendario y tareas desarrollado por Idion, gestiona la información. Se aplica a la app de iOS Celindar, no a otros productos de Idion."
+              ],
+              "ca": [
+                "Aquesta Política de privadesa explica com Celindar, un planificador local de calendari i tasques desenvolupat per Idion, gestiona la informació. S'aplica a l'app d'iOS Celindar, no a altres productes d'Idion."
+              ]
+            }
+          },
+          {
+            "id": "informationWeCollect",
+            "title": {
+              "en": "Information stored by Celindar",
+              "es": "Información que guarda Celindar",
+              "ca": "Informació que desa Celindar"
+            },
+            "body": {
+              "en": [
+                "Celindar stores on your device the tasks, categories, notes, recurrence and reminder rules, preferences, widget data, wallpaper settings, and locally generated calendar caches needed for the app to work.",
+                "If you connect Google Calendar, Celindar stores your Google account identifier, email address, display name, calendar metadata, visible-calendar choices, and a bounded cache of events on your device. OAuth access and refresh tokens are stored in the iOS Keychain. Celindar sends Google requests directly from your device to Google APIs."
+              ],
+              "es": [
+                "Celindar guarda en tu dispositivo las tareas, categorías, notas, reglas de repetición y recordatorios, preferencias, datos de widgets, ajustes de fondo y cachés de calendario generadas localmente necesarios para que la app funcione.",
+                "Si conectas Google Calendar, Celindar guarda en tu dispositivo el identificador de tu cuenta de Google, correo electrónico, nombre mostrado, metadatos de calendario, calendarios visibles y una caché limitada de eventos. Los tokens OAuth se guardan en el llavero de iOS. Celindar envía las solicitudes a Google directamente desde tu dispositivo."
+              ],
+              "ca": [
+                "Celindar desa al teu dispositiu les tasques, categories, notes, regles de repetició i recordatoris, preferències, dades dels ginys, ajustos de fons i memòries cau de calendari generades localment necessàries perquè l'app funcioni.",
+                "Si connectes Google Calendar, Celindar desa al teu dispositiu l'identificador del compte de Google, correu electrònic, nom mostrat, metadades de calendari, calendaris visibles i una memòria cau limitada d'esdeveniments. Els testimonis OAuth es desen al clauer d'iOS. Celindar envia les sol·licituds a Google directament des del teu dispositiu."
+              ]
+            }
+          },
+          {
+            "id": "doNotCollect",
+            "title": {
+              "en": "What we do not collect",
+              "es": "Lo que no recopilamos",
+              "ca": "El que no recopilem"
+            },
+            "body": {
+              "en": [
+                "Idion does not operate a Celindar analytics, advertising, task-sync, or account service and does not receive your tasks, calendar events, Google credentials, or wallpaper. Celindar does not collect contacts, location, camera or microphone data, advertising identifiers, health information, payment details, or biometric data.",
+                "Celindar contains no advertising SDK, cross-app tracking, or third-party analytics SDK. If this changes, we will update this policy before the change ships."
+              ],
+              "es": [
+                "Idion no opera un servicio de analítica, publicidad, sincronización de tareas o cuentas de Celindar y no recibe tus tareas, eventos de calendario, credenciales de Google ni fondo. Celindar no recopila contactos, ubicación, cámara, micrófono, identificadores publicitarios, información de salud, datos de pago ni biometría.",
+                "Celindar no contiene SDK de publicidad, seguimiento entre apps ni analítica de terceros. Si cambia, actualizaremos esta política antes de publicar el cambio."
+              ],
+              "ca": [
+                "Idion no opera cap servei d'analítica, publicitat, sincronització de tasques ni comptes de Celindar i no rep les teves tasques, esdeveniments de calendari, credencials de Google ni fons. Celindar no recopila contactes, ubicació, càmera, micròfon, identificadors publicitaris, informació de salut, dades de pagament ni biometria.",
+                "Celindar no conté cap SDK de publicitat, seguiment entre apps ni analítica de tercers. Si això canvia, actualitzarem aquesta política abans de publicar el canvi."
+              ]
+            }
+          },
+          {
+            "id": "photoLibraryPermission",
+            "title": {
+              "en": "Photo Library access",
+              "es": "Acceso a Fotos",
+              "ca": "Accés a Fotos"
+            },
+            "body": {
+              "en": [
+                "When you choose a background photo, Celindar copies the selected image into its private shared container for wallpaper rendering and colour matching. It does not scan or upload your library. You can still use the planner and other wallpaper designs without choosing a photo."
+              ],
+              "es": [
+                "Cuando eliges una foto de fondo, Celindar copia la imagen seleccionada en su contenedor privado compartido para generar el fondo y combinar los colores. No escanea ni sube tu fototeca. Puedes usar el planificador y otros diseños sin elegir una foto."
+              ],
+              "ca": [
+                "Quan tries una foto de fons, Celindar copia la imatge seleccionada al contenidor privat compartit per generar el fons i combinar els colors. No escaneja ni puja la fototeca. Pots utilitzar el planificador i altres dissenys sense triar cap foto."
+              ]
+            }
+          },
+          {
+            "id": "notifications",
+            "title": {
+              "en": "Local reminders",
+              "es": "Recordatorios locales",
+              "ca": "Recordatoris locals"
+            },
+            "body": {
+              "en": [
+                "Celindar reminders are local notifications scheduled and delivered by your device. There is no push token, notification server, or reminder data sent to Idion. Permission is requested when you choose a reminder, never for marketing, and can be withdrawn in app settings or iOS Settings."
+              ],
+              "es": [
+                "Los recordatorios de Celindar son notificaciones locales programadas y entregadas por tu dispositivo. No hay token push, servidor de notificaciones ni datos de recordatorios enviados a Idion. El permiso se solicita al elegir un recordatorio, nunca para marketing, y puede retirarse en la app o en Ajustes de iOS."
+              ],
+              "ca": [
+                "Els recordatoris de Celindar són notificacions locals programades i lliurades pel teu dispositiu. No hi ha cap testimoni push, servidor de notificacions ni dades de recordatoris enviades a Idion. El permís es demana en triar un recordatori, mai per a màrqueting, i es pot retirar a l'app o a Configuració d'iOS."
+              ]
+            }
+          },
+          {
+            "id": "howWeUseInformation",
+            "title": {
+              "en": "How information is used",
+              "es": "Cómo se usa la información",
+              "ca": "Com s'utilitza la informació"
+            },
+            "body": {
+              "en": [
+                "Information stored by Celindar is used on your device to show and manage tasks, calendars, reminders, widgets, backups, and wallpaper images. Google user data is used only to provide the calendar features you request.",
+                "If you give Celindar access to Apple Calendar, you can display selected calendars and use the iOS event editor to make changes. Calendar changes may sync through the account you chose. You can revoke access in iOS Settings."
+              ],
+              "es": [
+                "La información que guarda Celindar se usa en tu dispositivo para mostrar y gestionar tareas, calendarios, recordatorios, widgets, copias y fondos. Los datos de Google se usan únicamente para proporcionar las funciones de calendario que solicitas.",
+                "Si autorizas el acceso a Calendario de Apple, puedes mostrar los calendarios que elijas y hacer cambios con el editor de eventos de iOS. Los cambios pueden sincronizarse mediante la cuenta elegida. Puedes retirar el permiso en Ajustes de iOS."
+              ],
+              "ca": [
+                "La informació que desa Celindar s'utilitza al teu dispositiu per mostrar i gestionar tasques, calendaris, recordatoris, ginys, còpies i fons. Les dades de Google s'utilitzen únicament per proporcionar les funcions de calendari que demanes.",
+                "Si autoritzes l’accés al Calendari d’Apple, pots mostrar els calendaris que triïs i fer canvis amb l’editor d’esdeveniments d’iOS. Els canvis es poden sincronitzar a través del compte triat. Pots revocar el permís als ajustos d’iOS."
+              ]
+            }
+          },
+          {
+            "id": "thirdPartyServices",
+            "title": {
+              "en": "Apple and Google services",
+              "es": "Servicios de Apple y Google",
+              "ca": "Serveis d'Apple i Google"
+            },
+            "body": {
+              "en": [
+                "Apple processes information under its own policies when you use iOS permissions, EventKit, Keychain, widgets, Shortcuts, or the share sheet. Google processes information under its own policies when you voluntarily connect Google Calendar.",
+                "Google data is not sold, used for advertising, transferred to data brokers, or used to train generalized artificial-intelligence models. Idion does not read it unless you deliberately provide it in a support request. Celindar's use of Google data is limited to the user-facing calendar features described here.",
+                "Apple processes Celindar Pro purchases. Celindar uses StoreKit on your device to check whether Pro is active and to restore purchases. Idion does not receive your card or bank details. Apple may provide sales and subscription reports through App Store Connect."
+              ],
+              "es": [
+                "Apple procesa información según sus propias políticas cuando usas permisos de iOS, EventKit, Llavero, widgets, Atajos o la hoja de compartir. Google procesa información según sus políticas cuando conectas voluntariamente Google Calendar.",
+                "Los datos de Google no se venden, no se usan para publicidad, no se transfieren a intermediarios ni para entrenar modelos de IA generalizados. Idion no los lee salvo que los proporciones deliberadamente en una solicitud de soporte. El uso de datos de Google se limita a las funciones de calendario descritas aquí.",
+                "Apple procesa las compras de Celindar Pro. Celindar utiliza StoreKit en tu dispositivo para comprobar si Pro está activo y restaurar compras. Idion no recibe los datos de tu tarjeta o cuenta bancaria. Apple puede facilitar informes de ventas y suscripciones a través de App Store Connect."
+              ],
+              "ca": [
+                "Apple processa informació segons les seves polítiques quan fas servir permisos d'iOS, EventKit, Clauer, ginys, Dreceres o el full de compartir. Google processa informació segons les seves polítiques quan connectes voluntàriament Google Calendar.",
+                "Les dades de Google no es venen, no s'utilitzen per a publicitat, no es transfereixen a intermediaris ni per entrenar models d'IA generalitzats. Idion no les llegeix tret que les proporcionis deliberadament en una sol·licitud de suport. L'ús de dades de Google es limita a les funcions de calendari descrites aquí.",
+                "Apple processa les compres de Celindar Pro. Celindar utilitza StoreKit al dispositiu per comprovar si Pro està actiu i restaurar compres. Idion no rep les dades de la targeta ni del compte bancari. Apple pot facilitar informes de vendes i subscripcions a través d’App Store Connect."
+              ]
+            }
+          },
+          {
+            "id": "security",
+            "title": {
+              "en": "Security",
+              "es": "Seguridad",
+              "ca": "Seguretat"
+            },
+            "body": {
+              "en": [
+                "Celindar keeps its task database in the iOS App Group container and Google OAuth tokens in the iOS Keychain. Requests to Google APIs use HTTPS. No security measure is perfect, but Idion does not maintain a Celindar server containing this information."
+              ],
+              "es": [
+                "Celindar guarda su base de tareas en el contenedor App Group de iOS y los tokens OAuth de Google en el Llavero de iOS. Las solicitudes a las API de Google usan HTTPS. Ninguna medida es perfecta, pero Idion no mantiene un servidor de Celindar con esta información."
+              ],
+              "ca": [
+                "Celindar desa la base de tasques al contenidor App Group d'iOS i els testimonis OAuth de Google al Clauer d'iOS. Les sol·licituds a les API de Google utilitzen HTTPS. Cap mesura és perfecta, però Idion no manté cap servidor de Celindar amb aquesta informació."
+              ]
+            }
+          },
+          {
+            "id": "dataRetention",
+            "title": {
+              "en": "Retention and deletion",
+              "es": "Conservación y eliminación",
+              "ca": "Conservació i eliminació"
+            },
+            "body": {
+              "en": [
+                "On-device Celindar data remains until you remove it in the app, restore a backup, or delete the app. Disconnecting Google Calendar requests token revocation and deletes the local token, account details, calendar metadata, sync state, and cached Google events. You can also revoke access in your Google Account.",
+                "When you export a backup, you choose where to save or share it. The JSON file contains your tasks, preferences and calendar tracking settings. It can include account and calendar identifiers, labels, event identifiers and completion times. It excludes sign-in tokens, external event details and wallpaper photos. Keep it private and delete exported copies separately."
+              ],
+              "es": [
+                "Los datos de Celindar en el dispositivo permanecen hasta que los eliminas en la app, restauras una copia o borras la app. Desconectar Google Calendar solicita revocar el token y borra el token local, datos de cuenta, metadatos, estado de sincronización y eventos de Google en caché. También puedes revocar el acceso en tu cuenta de Google.",
+                "Al exportar una copia de seguridad, tú eliges dónde guardarla o compartirla. El archivo JSON contiene tus tareas, preferencias y ajustes de seguimiento de calendarios. Puede incluir identificadores de cuentas, calendarios y eventos, etiquetas y horas de finalización. Excluye tokens de acceso, detalles de eventos externos y fotos de fondo. Protégelo y elimina las copias exportadas por separado."
+              ],
+              "ca": [
+                "Les dades de Celindar al dispositiu es conserven fins que les elimines a l'app, restaures una còpia o elimines l'app. Desconnectar Google Calendar sol·licita revocar el testimoni i elimina el testimoni local, dades del compte, metadades, estat de sincronització i esdeveniments de Google en memòria cau. També pots revocar l'accés al teu compte de Google.",
+                "Quan exportes una còpia de seguretat, tries on desar-la o compartir-la. El fitxer JSON conté les teves tasques, preferències i opcions de seguiment de calendaris. Pot incloure identificadors de comptes, calendaris i esdeveniments, etiquetes i hores de finalització. Exclou els testimonis d’accés, els detalls dels esdeveniments externs i les fotos de fons. Protegeix-lo i elimina les còpies exportades per separat."
+              ]
+            }
+          },
+          {
+            "id": "internationalTransfers",
+            "title": {
+              "en": "International transfers",
+              "es": "Transferencias internacionales",
+              "ca": "Transferències internacionals"
+            },
+            "body": {
+              "en": [
+                "Idion does not receive or transfer Celindar task or calendar data. If you connect Google Calendar, your device communicates directly with Google, whose processing and international transfers are governed by Google's own terms and privacy policy."
+              ],
+              "es": [
+                "Idion no recibe ni transfiere datos de tareas o calendarios de Celindar. Si conectas Google Calendar, tu dispositivo se comunica directamente con Google, cuyo tratamiento y transferencias internacionales se rigen por sus propios términos y política."
+              ],
+              "ca": [
+                "Idion no rep ni transfereix dades de tasques o calendaris de Celindar. Si connectes Google Calendar, el teu dispositiu es comunica directament amb Google, el tractament i les transferències internacionals del qual es regeixen pels seus propis termes i política."
+              ]
+            }
+          },
+          {
+            "id": "userRights",
+            "title": {
+              "en": "Your choices and rights",
+              "es": "Tus opciones y derechos",
+              "ca": "Les teves opcions i drets"
+            },
+            "body": {
+              "en": [
+                "You control the information Celindar stores locally: edit or delete tasks in the app, disconnect Google, export a portable backup, or delete the app. For privacy questions or assistance exercising applicable rights, contact us through the Contact page. Because Idion does not hold a Celindar account database, it cannot retrieve or erase data that remains only on your device."
+              ],
+              "es": [
+                "Controlas la información local de Celindar: edita o elimina tareas, desconecta Google, exporta una copia portátil o borra la app. Para preguntas de privacidad o ayuda con derechos aplicables, contáctanos mediante la página de Contacto. Como Idion no tiene una base de cuentas de Celindar, no puede recuperar ni borrar datos que solo permanecen en tu dispositivo."
+              ],
+              "ca": [
+                "Controles la informació local de Celindar: edita o elimina tasques, desconnecta Google, exporta una còpia portable o elimina l'app. Per a preguntes de privadesa o ajuda amb drets aplicables, contacta'ns mitjançant la pàgina de Contacte. Com que Idion no té una base de comptes de Celindar, no pot recuperar ni eliminar dades que només romanen al teu dispositiu."
+              ]
+            }
+          },
+          {
+            "id": "childrensPrivacy",
+            "title": {
+              "en": "Children's privacy",
+              "es": "Privacidad de menores",
+              "ca": "Privadesa dels menors"
+            },
+            "body": {
+              "en": [
+                "Celindar is not directed to children. We do not knowingly collect information from children through a Celindar service. If you believe a child has provided us information in a support request, contact us so we can remove it."
+              ],
+              "es": [
+                "Celindar no está dirigido a menores. No recopilamos deliberadamente información de menores mediante un servicio de Celindar. Si crees que un menor nos ha proporcionado información en una solicitud de soporte, contáctanos para eliminarla."
+              ],
+              "ca": [
+                "Celindar no s'adreça a menors. No recopilem deliberadament informació de menors mitjançant un servei de Celindar. Si creus que un menor ens ha proporcionat informació en una sol·licitud de suport, contacta'ns per eliminar-la."
+              ]
+            }
+          },
+          {
+            "id": "changes",
+            "title": {
+              "en": "Changes",
+              "es": "Cambios",
+              "ca": "Canvis"
+            },
+            "body": {
+              "en": [
+                "We will update this policy and its last-updated date before changing the practices described here. For a material change to Google user-data use, we will provide appropriate notice and obtain consent where required."
+              ],
+              "es": [
+                "Actualizaremos esta política y su fecha antes de cambiar las prácticas descritas aquí. Para un cambio material en el uso de datos de Google, daremos el aviso apropiado y pediremos consentimiento cuando sea necesario."
+              ],
+              "ca": [
+                "Actualitzarem aquesta política i la seva data abans de canviar les pràctiques descrites aquí. Per a un canvi material en l'ús de dades de Google, donarem l'avís adequat i demanarem consentiment quan calgui."
+              ]
+            }
+          },
+          {
+            "id": "contact",
+            "title": {
+              "en": "Contact",
+              "es": "Contacto",
+              "ca": "Contacte"
+            },
+            "body": {
+              "en": [
+                "For questions about this policy, email support@scriptiastories.com. For legal notices, email legal@scriptiastories.com."
+              ],
+              "es": [
+                "Para preguntas sobre esta política, escribe a support@scriptiastories.com. Para avisos legales, escribe a legal@scriptiastories.com."
+              ],
+              "ca": [
+                "Per a preguntes sobre aquesta política, escriu a support@scriptiastories.com. Per a avisos legals, escriu a legal@scriptiastories.com."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "docKey": "terms",
+        "slug": "terms",
+        "labelKey": "termsEula",
+        "lastUpdated": "2026-12-30",
+        "title": {
+          "en": "Celindar Terms of Use",
+          "es": "Términos de uso de Celindar",
+          "ca": "Termes d'ús de Celindar"
+        },
+        "description": {
+          "en": "The end-user licence agreement for the Celindar app.",
+          "es": "El acuerdo de licencia de usuario final de la app Celindar.",
+          "ca": "L'acord de llicència d'usuari final de l'app Celindar."
+        },
+        "sections": [
+          {
+            "id": "licenceScope",
+            "title": {
+              "en": "Licence and scope",
+              "es": "Licencia y alcance",
+              "ca": "Llicència i abast"
+            },
+            "body": {
+              "en": [
+                "These Terms are the end-user licence agreement between you and Idion for Celindar. We grant you a personal, non-exclusive, non-transferable, revocable licence to use Celindar for your own use on devices you own or control, subject to applicable store usage rules.",
+                "You may not sell, rent, sublicense, redistribute, copy, modify, decompile, or reverse engineer Celindar except where applicable law expressly permits it."
+              ],
+              "es": [
+                "Estos Términos son el acuerdo de licencia de usuario final entre tú e Idion para Celindar. Te concedemos una licencia personal, no exclusiva, intransferible y revocable para usar Celindar en dispositivos que poseas o controles, conforme a las reglas de la tienda.",
+                "No puedes vender, alquilar, sublicenciar, redistribuir, copiar, modificar, descompilar ni aplicar ingeniería inversa a Celindar salvo cuando la ley lo permita expresamente."
+              ],
+              "ca": [
+                "Aquests Termes són l'acord de llicència d'usuari final entre tu i Idion per a Celindar. Et concedim una llicència personal, no exclusiva, intransferible i revocable per usar Celindar en dispositius que posseeixis o controlis, d'acord amb les regles de la botiga.",
+                "No pots vendre, llogar, sublicenciar, redistribuir, copiar, modificar, descompilar ni aplicar enginyeria inversa a Celindar excepte quan la llei ho permeti expressament."
+              ]
+            }
+          },
+          {
+            "id": "celindarPro",
+            "title": {
+              "en": "Celindar Pro subscriptions",
+              "es": "Suscripciones a Celindar Pro",
+              "ca": "Subscripcions a Celindar Pro"
+            },
+            "body": {
+              "en": [
+                "Celindar Pro is optional. Before you confirm, Apple shows the price, the weekly or yearly billing period and any trial offer. Apple charges your Apple Account when you confirm a paid plan or when an eligible free trial ends. The subscription renews automatically unless you cancel. To manage or cancel it, open Settings on your iPhone, tap your name, then Subscriptions and Celindar. Cancel a trial at least 24 hours before it ends to avoid a charge. Deleting the app does not cancel a subscription. Use Restore purchases in the app with the same Apple Account to recover access."
+              ],
+              "es": [
+                "Celindar Pro es opcional. Antes de confirmar, Apple muestra el precio, el periodo semanal o anual y cualquier oferta de prueba. Apple cobra en tu cuenta de Apple al confirmar el plan de pago o al terminar la prueba gratuita. La suscripción se renueva automáticamente hasta que la canceles. Para gestionarla o cancelarla, abre Ajustes en el iPhone, toca tu nombre y elige Suscripciones y Celindar. Cancela la prueba al menos 24 horas antes de que termine para evitar el cobro. Eliminar la app no cancela la suscripción. Para recuperar el acceso, usa Restaurar compras en la app con la misma cuenta de Apple."
+              ],
+              "ca": [
+                "Celindar Pro és opcional. Abans de confirmar, Apple mostra el preu, el període setmanal o anual i les ofertes de prova. Apple cobra al teu compte d’Apple en confirmar el pla de pagament o quan acaba la prova gratuïta. La subscripció es renova automàticament fins que la cancel·lis. Per gestionar-la o cancel·lar-la, obre els ajustos de l’iPhone, toca el teu nom i tria Subscripcions i Celindar. Cancel·la la prova almenys 24 hores abans que acabi per evitar el cobrament. Eliminar l’app no cancel·la la subscripció. Per recuperar l’accés, fes servir Restaura les compres a l’app amb el mateix compte d’Apple."
+              ]
+            }
+          },
+          {
+            "id": "eligibility",
+            "title": {
+              "en": "Eligibility",
+              "es": "Elegibilidad",
+              "ca": "Elegibilitat"
+            },
+            "body": {
+              "en": [
+                "You must be able to enter a binding agreement where you live. If you use Celindar for another person or organisation, you confirm that you are authorised to accept these Terms."
+              ],
+              "es": [
+                "Debes poder celebrar un acuerdo vinculante donde vives. Si usas Celindar para otra persona u organización, confirmas que estás autorizado a aceptar estos Términos."
+              ],
+              "ca": [
+                "Has de poder formalitzar un acord vinculant on vius. Si uses Celindar per a una altra persona o organització, confirmes que estàs autoritzat a acceptar aquests Termes."
+              ]
+            }
+          },
+          {
+            "id": "acceptableUse",
+            "title": {
+              "en": "Acceptable use",
+              "es": "Uso aceptable",
+              "ca": "Ús acceptable"
+            },
+            "body": {
+              "en": [
+                "Use Celindar lawfully and as intended. The Acceptable Use Policy forms part of these Terms."
+              ],
+              "es": [
+                "Usa Celindar legalmente y conforme a su finalidad. La Política de uso aceptable forma parte de estos Términos."
+              ],
+              "ca": [
+                "Fes servir Celindar legalment i d'acord amb la seva finalitat. La Política d'ús acceptable forma part d'aquests Termes."
+              ]
+            }
+          },
+          {
+            "id": "feedback",
+            "title": {
+              "en": "Feedback",
+              "es": "Comentarios",
+              "ca": "Comentaris"
+            },
+            "body": {
+              "en": [
+                "If you send us suggestions about Celindar, we may use them without obligation to you. This does not transfer ownership of your tasks or other local content."
+              ],
+              "es": [
+                "Si nos envías sugerencias sobre Celindar, podremos usarlas sin obligación contigo. Esto no transfiere la propiedad de tus tareas u otro contenido local."
+              ],
+              "ca": [
+                "Si ens envies suggeriments sobre Celindar, els podrem utilitzar sense cap obligació envers tu. Això no transfereix la propietat de les teves tasques ni d'altre contingut local."
+              ]
+            }
+          },
+          {
+            "id": "intellectualProperty",
+            "title": {
+              "en": "Intellectual property",
+              "es": "Propiedad intelectual",
+              "ca": "Propietat intel·lectual"
+            },
+            "body": {
+              "en": [
+                "Celindar, its software, design, and content belong to Idion and its licensors. These Terms grant a licence to use the app, not ownership of it."
+              ],
+              "es": [
+                "Celindar, su software, diseño y contenido pertenecen a Idion y sus licenciantes. Estos Términos conceden una licencia de uso, no propiedad."
+              ],
+              "ca": [
+                "Celindar, el seu programari, disseny i contingut pertanyen a Idion i als seus llicenciants. Aquests Termes concedeixen una llicència d'ús, no propietat."
+              ]
+            }
+          },
+          {
+            "id": "availability",
+            "title": {
+              "en": "Availability",
+              "es": "Disponibilidad",
+              "ca": "Disponibilitat"
+            },
+            "body": {
+              "en": [
+                "Celindar is provided on an availability basis. Some features depend on your device, iOS, Apple services, Google services, or a network connection, and may be unavailable or interrupted."
+              ],
+              "es": [
+                "Celindar se proporciona según disponibilidad. Algunas funciones dependen de tu dispositivo, iOS, servicios de Apple, servicios de Google o conexión de red, y pueden no estar disponibles o interrumpirse."
+              ],
+              "ca": [
+                "Celindar es proporciona segons disponibilitat. Algunes funcions depenen del teu dispositiu, iOS, serveis d'Apple, serveis de Google o connexió de xarxa, i poden no estar disponibles o interrompre's."
+              ]
+            }
+          },
+          {
+            "id": "serviceModifications",
+            "title": {
+              "en": "Changes to Celindar",
+              "es": "Cambios en Celindar",
+              "ca": "Canvis a Celindar"
+            },
+            "body": {
+              "en": [
+                "We may change, add, or remove features as Celindar develops. We will make reasonable efforts to give notice where a material change affects the app."
+              ],
+              "es": [
+                "Podemos cambiar, añadir o retirar funciones a medida que Celindar evoluciona. Haremos esfuerzos razonables por avisar cuando un cambio material afecte a la app."
+              ],
+              "ca": [
+                "Podem canviar, afegir o retirar funcions a mesura que Celindar evoluciona. Farem esforços raonables per avisar quan un canvi material afecti l'app."
+              ]
+            }
+          },
+          {
+            "id": "thirdPartyLinks",
+            "title": {
+              "en": "Third-party services",
+              "es": "Servicios de terceros",
+              "ca": "Serveis de tercers"
+            },
+            "body": {
+              "en": [
+                "Celindar can open or connect to Apple and Google services. Their terms and privacy policies apply to those services, and Idion is not responsible for their content or practices."
+              ],
+              "es": [
+                "Celindar puede abrir o conectarse a servicios de Apple y Google. Sus términos y políticas se aplican a esos servicios, e Idion no es responsable de su contenido o prácticas."
+              ],
+              "ca": [
+                "Celindar pot obrir o connectar-se a serveis d'Apple i Google. Els seus termes i polítiques s'apliquen a aquests serveis, i Idion no és responsable del seu contingut o pràctiques."
+              ]
+            }
+          },
+          {
+            "id": "thirdPartyTerms",
+            "title": {
+              "en": "Third-party terms",
+              "es": "Términos de terceros",
+              "ca": "Termes de tercers"
+            },
+            "body": {
+              "en": [
+                "You must comply with applicable third-party terms when using Celindar. Apple and its subsidiaries are third-party beneficiaries of these Terms for the App Store version and may enforce them."
+              ],
+              "es": [
+                "Debes cumplir los términos de terceros aplicables al usar Celindar. Apple y sus filiales son terceros beneficiarios de estos Términos para la versión de App Store y pueden hacerlos cumplir."
+              ],
+              "ca": [
+                "Has de complir els termes de tercers aplicables en usar Celindar. Apple i les seves filials són tercers beneficiaris d'aquests Termes per a la versió d'App Store i els poden fer complir."
+              ]
+            }
+          },
+          {
+            "id": "termination",
+            "title": {
+              "en": "Ending use",
+              "es": "Finalizar el uso",
+              "ca": "Finalitzar l'ús"
+            },
+            "body": {
+              "en": [
+                "You may stop using Celindar at any time by deleting the app and, where relevant, disconnecting Google Calendar. We may end or restrict use if required by law or if these Terms are materially breached."
+              ],
+              "es": [
+                "Puedes dejar de usar Celindar en cualquier momento eliminando la app y, cuando corresponda, desconectando Google Calendar. Podemos terminar o restringir el uso si lo exige la ley o si incumples materialmente estos Términos."
+              ],
+              "ca": [
+                "Pots deixar d'utilitzar Celindar en qualsevol moment eliminant l'app i, quan correspongui, desconnectant Google Calendar. Podem acabar o restringir l'ús si ho exigeix la llei o si incompleixes materialment aquests Termes."
+              ]
+            }
+          },
+          {
+            "id": "disclaimers",
+            "title": {
+              "en": "Disclaimers",
+              "es": "Exenciones",
+              "ca": "Exempcions"
+            },
+            "body": {
+              "en": [
+                "Celindar is provided as is and as available to the extent permitted by law. Nothing in these Terms limits consumer rights that cannot lawfully be limited."
+              ],
+              "es": [
+                "Celindar se proporciona tal cual y según disponibilidad en la medida permitida por la ley. Nada de estos Términos limita derechos de consumo que no puedan limitarse legalmente."
+              ],
+              "ca": [
+                "Celindar es proporciona tal com està i segons disponibilitat en la mesura permesa per la llei. Res d'aquests Termes limita drets de consum que no es puguin limitar legalment."
+              ]
+            }
+          },
+          {
+            "id": "limitationOfLiability",
+            "title": {
+              "en": "Limitation of liability",
+              "es": "Limitación de responsabilidad",
+              "ca": "Limitació de responsabilitat"
+            },
+            "body": {
+              "en": [
+                "To the extent permitted by law, Idion is not liable for indirect, incidental, special, or consequential loss arising from Celindar. Nothing excludes liability that cannot lawfully be excluded."
+              ],
+              "es": [
+                "En la medida permitida por la ley, Idion no responde de pérdidas indirectas, incidentales, especiales o consecuentes derivadas de Celindar. Nada excluye responsabilidad que no pueda excluirse legalmente."
+              ],
+              "ca": [
+                "En la mesura permesa per la llei, Idion no respon de pèrdues indirectes, incidentals, especials o conseqüents derivades de Celindar. Res no exclou responsabilitat que no es pugui excloure legalment."
+              ]
+            }
+          },
+          {
+            "id": "disputeResolution",
+            "title": {
+              "en": "Resolving a dispute",
+              "es": "Resolución de conflictos",
+              "ca": "Resolució de conflictes"
+            },
+            "body": {
+              "en": [
+                "Contact legal@scriptiastories.com first if something goes wrong. If we cannot resolve it informally, the courts identified below have jurisdiction, subject to mandatory consumer protections where you live."
+              ],
+              "es": [
+                "Contacta primero con legal@scriptiastories.com si surge un problema. Si no podemos resolverlo informalmente, tendrán jurisdicción los tribunales indicados abajo, sin perjuicio de protecciones obligatorias del consumidor."
+              ],
+              "ca": [
+                "Contacta primer amb legal@scriptiastories.com si sorgeix un problema. Si no el podem resoldre informalment, tindran jurisdicció els tribunals indicats a continuació, sense perjudici de proteccions obligatòries del consumidor."
+              ]
+            }
+          },
+          {
+            "id": "governingLaw",
+            "title": {
+              "en": "Governing law",
+              "es": "Ley aplicable",
+              "ca": "Llei aplicable"
+            },
+            "body": {
+              "en": [
+                "Celindar is operated by Idion in Spain. These Terms are governed by Spanish law, without prejudice to mandatory consumer protections in your country of residence."
+              ],
+              "es": [
+                "Celindar es operado por Idion en España. Estos Términos se rigen por la ley española, sin perjuicio de las protecciones obligatorias del consumidor en tu país de residencia."
+              ],
+              "ca": [
+                "Celindar és operat per Idion a Espanya. Aquests Termes es regeixen per la llei espanyola, sense perjudici de les proteccions obligatòries del consumidor al teu país de residència."
+              ]
+            }
+          },
+          {
+            "id": "exportCompliance",
+            "title": {
+              "en": "Export compliance",
+              "es": "Cumplimiento de exportación",
+              "ca": "Compliment d'exportació"
+            },
+            "body": {
+              "en": [
+                "You may not use or export Celindar except as permitted by the laws of Spain, the European Union, the United States, and the place where you obtained it."
+              ],
+              "es": [
+                "No puedes usar ni exportar Celindar salvo conforme a las leyes de España, la Unión Europea, Estados Unidos y el lugar donde lo obtuviste."
+              ],
+              "ca": [
+                "No pots utilitzar ni exportar Celindar excepte d'acord amb les lleis d'Espanya, la Unió Europea, els Estats Units i el lloc on l'has obtingut."
+              ]
+            }
+          },
+          {
+            "id": "appStoreTerms",
+            "title": {
+              "en": "App Store terms",
+              "es": "Términos de App Store",
+              "ca": "Termes de l'App Store"
+            },
+            "body": {
+              "en": [
+                "For the App Store version, these Terms are between you and Idion, not Apple. Apple has no obligation to provide maintenance or support and is not responsible for addressing claims relating to Celindar. If the app fails to conform to an applicable warranty, you may notify Apple, which may refund the purchase price if any; Apple has no other warranty obligation."
+              ],
+              "es": [
+                "Para la versión de App Store, estos Términos son entre tú e Idion, no Apple. Apple no tiene obligación de mantenimiento o soporte y no es responsable de reclamaciones sobre Celindar. Si la app incumple una garantía aplicable, puedes avisar a Apple, que podrá reembolsar el precio si lo hubiera; Apple no tiene otra obligación de garantía."
+              ],
+              "ca": [
+                "Per a la versió d'App Store, aquests Termes són entre tu i Idion, no Apple. Apple no té obligació de manteniment o suport i no és responsable de reclamacions sobre Celindar. Si l'app incompleix una garantia aplicable, pots avisar Apple, que podrà reemborsar el preu si n'hi hagués; Apple no té cap altra obligació de garantia."
+              ]
+            }
+          },
+          {
+            "id": "whoWeAre",
+            "title": {
+              "en": "Who we are",
+              "es": "Quiénes somos",
+              "ca": "Qui som"
+            },
+            "body": {
+              "en": [
+                "Celindar is published by Idion, Roc Boronat 138, 08018 Barcelona, Spain. For app support email support@scriptiastories.com. For legal questions email legal@scriptiastories.com."
+              ],
+              "es": [
+                "Celindar es publicado por Idion, Roc Boronat 138, 08018 Barcelona, España. Para soporte escribe a support@scriptiastories.com. Para cuestiones legales escribe a legal@scriptiastories.com."
+              ],
+              "ca": [
+                "Celindar és publicat per Idion, Roc Boronat 138, 08018 Barcelona, Espanya. Per a suport escriu a support@scriptiastories.com. Per a qüestions legals escriu a legal@scriptiastories.com."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "docKey": "contact",
+        "slug": "contact",
+        "lastUpdated": "2026-12-30",
+        "title": {
+          "en": "Contact Celindar",
+          "es": "Contacto de Celindar",
+          "ca": "Contacte de Celindar"
+        },
+        "description": {
+          "en": "How to contact Idion about Celindar.",
+          "es": "Cómo contactar con Idion sobre Celindar.",
+          "ca": "Com contactar amb Idion sobre Celindar."
+        },
+        "sections": [
+          {
+            "id": "support",
+            "title": {
+              "en": "Support",
+              "es": "Soporte",
+              "ca": "Suport"
+            },
+            "body": {
+              "en": [
+                "For help using Celindar, email support@scriptiastories.com and include the app version, iOS version, device model, and feature involved.",
+                "For a missing calendar, check calendar permissions and the visibility switch for that calendar. For a stale widget, open Celindar once and add the widget again. If a wallpaper stops updating, run the shortcut manually and check the last successful run on the Wallpaper screen.",
+                "For Celindar Pro, check your Apple Account subscriptions and tap Restore purchases on the Pro screen. Never email payment details, sign-in codes or backup files."
+              ],
+              "es": [
+                "Para ayuda con Celindar, escribe a support@scriptiastories.com e incluye versión de la app, versión de iOS, modelo y función implicada.",
+                "Si falta un calendario, comprueba los permisos y su visibilidad. Si un widget no se actualiza, abre Celindar y vuelve a añadirlo. Si el fondo deja de actualizarse, ejecuta el atajo manualmente y consulta la última ejecución correcta en la pantalla de fondos.",
+                "Para Celindar Pro, revisa las suscripciones de tu cuenta de Apple y pulsa Restaurar compras en la pantalla Pro. Nunca envíes por correo datos de pago, códigos de acceso ni copias de seguridad."
+              ],
+              "ca": [
+                "Per obtenir ajuda amb Celindar, escriu a support@scriptiastories.com i inclou la versió de l'app, versió d'iOS, model i funció implicada.",
+                "Si falta un calendari, comprova els permisos i la visibilitat. Si un giny no s’actualitza, obre Celindar i torna’l a afegir. Si el fons deixa d’actualitzar-se, executa la drecera manualment i consulta la darrera execució correcta a la pantalla de fons.",
+                "Per a Celindar Pro, revisa les subscripcions del compte d’Apple i toca Restaura les compres a la pantalla Pro. No enviïs mai per correu dades de pagament, codis d’accés ni còpies de seguretat."
+              ]
+            }
+          },
+          {
+            "id": "privacy",
+            "title": {
+              "en": "Privacy",
+              "es": "Privacidad",
+              "ca": "Privadesa"
+            },
+            "body": {
+              "en": [
+                "For questions about Celindar data or privacy rights, email support@scriptiastories.com. Explain whether your request concerns local app data, a Google connection, or information you voluntarily sent to support."
+              ],
+              "es": [
+                "Para preguntas sobre datos de Celindar o derechos de privacidad, escribe a support@scriptiastories.com. Indica si tu solicitud se refiere a datos locales, una conexión de Google o información enviada voluntariamente a soporte."
+              ],
+              "ca": [
+                "Per a preguntes sobre dades de Celindar o drets de privadesa, escriu a support@scriptiastories.com. Indica si la teva sol·licitud es refereix a dades locals, una connexió de Google o informació enviada voluntàriament a suport."
+              ]
+            }
+          },
+          {
+            "id": "security",
+            "title": {
+              "en": "Security",
+              "es": "Seguridad",
+              "ca": "Seguretat"
+            },
+            "body": {
+              "en": [
+                "To report a security problem, email legal@scriptiastories.com with enough detail to reproduce it. We will acknowledge good-faith reports and ask that you do not exploit a vulnerability."
+              ],
+              "es": [
+                "Para informar de un problema de seguridad, escribe a legal@scriptiastories.com con detalle suficiente para reproducirlo. Confirmaremos los avisos de buena fe y pedimos que no explotes una vulnerabilidad."
+              ],
+              "ca": [
+                "Per informar d'un problema de seguretat, escriu a legal@scriptiastories.com amb prou detall per reproduir-lo. Confirmarem els avisos de bona fe i demanem que no explotis cap vulnerabilitat."
+              ]
+            }
+          },
+          {
+            "id": "legal",
+            "title": {
+              "en": "Legal notices",
+              "es": "Avisos legales",
+              "ca": "Avisos legals"
+            },
+            "body": {
+              "en": [
+                "For legal notices or questions about these Terms, email legal@scriptiastories.com. Celindar is published by Idion, Roc Boronat 138, 08018 Barcelona, Spain."
+              ],
+              "es": [
+                "Para avisos legales o preguntas sobre estos Términos, escribe a legal@scriptiastories.com. Celindar es publicado por Idion, Roc Boronat 138, 08018 Barcelona, España."
+              ],
+              "ca": [
+                "Per a avisos legals o preguntes sobre aquests Termes, escriu a legal@scriptiastories.com. Celindar és publicat per Idion, Roc Boronat 138, 08018 Barcelona, Espanya."
+              ]
+            }
+          },
+          {
+            "id": "responseTime",
+            "title": {
+              "en": "Response time",
+              "es": "Tiempo de respuesta",
+              "ca": "Temps de resposta"
+            },
+            "body": {
+              "en": [
+                "We aim to respond within a few business days. Where law sets a deadline for a request, we respond within that deadline."
+              ],
+              "es": [
+                "Nuestro objetivo es responder en unos días laborables. Cuando la ley establezca un plazo para una solicitud, responderemos dentro de ese plazo."
+              ],
+              "ca": [
+                "El nostre objectiu és respondre en uns dies laborables. Quan la llei estableixi un termini per a una sol·licitud, respondrem dins d'aquest termini."
+              ]
+            }
+          },
+          {
+            "id": "languages",
+            "title": {
+              "en": "Languages",
+              "es": "Idiomas",
+              "ca": "Idiomes"
+            },
+            "body": {
+              "en": [
+                "We can help in English, Spanish, and Catalan."
+              ],
+              "es": [
+                "Podemos ayudar en inglés, español y catalán."
+              ],
+              "ca": [
+                "Podem ajudar en anglès, castellà i català."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "docKey": "acceptableUse",
+        "slug": "acceptable-use",
+        "lastUpdated": "2026-09-21",
+        "title": {
+          "en": "Celindar Acceptable Use Policy",
+          "es": "Política de uso aceptable de Celindar",
+          "ca": "Política d'ús acceptable de Celindar"
+        },
+        "description": {
+          "en": "What is not allowed when using Celindar.",
+          "es": "Lo que no está permitido al usar Celindar.",
+          "ca": "El que no està permès en utilitzar Celindar."
+        },
+        "sections": [
+          {
+            "id": "prohibitedBehaviour",
+            "title": {
+              "en": "Use Celindar lawfully",
+              "es": "Usa Celindar legalmente",
+              "ca": "Utilitza Celindar legalment"
+            },
+            "body": {
+              "en": [
+                "Do not use Celindar to break the law, harm anyone, or interfere with the app or its connected services."
+              ],
+              "es": [
+                "No uses Celindar para infringir la ley, perjudicar a alguien o interferir con la app o sus servicios conectados."
+              ],
+              "ca": [
+                "No utilitzis Celindar per infringir la llei, perjudicar ningú o interferir amb l'app o els seus serveis connectats."
+              ]
+            }
+          },
+          {
+            "id": "abuseAndFraud",
+            "title": {
+              "en": "Abuse and fraud",
+              "es": "Abuso y fraude",
+              "ca": "Abús i frau"
+            },
+            "body": {
+              "en": [
+                "Do not use Celindar in connection with fraud, impersonation, or attempts to obtain services or access that you are not entitled to use."
+              ],
+              "es": [
+                "No uses Celindar en relación con fraude, suplantación o intentos de obtener servicios o acceso a los que no tienes derecho."
+              ],
+              "ca": [
+                "No utilitzis Celindar en relació amb frau, suplantació o intents d'obtenir serveis o accés als quals no tens dret."
+              ]
+            }
+          },
+          {
+            "id": "reverseEngineering",
+            "title": {
+              "en": "Reverse engineering",
+              "es": "Ingeniería inversa",
+              "ca": "Enginyeria inversa"
+            },
+            "body": {
+              "en": [
+                "Do not copy, modify, decompile, disassemble, or reverse engineer Celindar except where applicable law expressly permits it."
+              ],
+              "es": [
+                "No copies, modifiques, descompiles, desmontes ni apliques ingeniería inversa a Celindar salvo cuando la ley aplicable lo permita expresamente."
+              ],
+              "ca": [
+                "No copiïs, modifiquis, descompilis, desmuntis ni apliquis enginyeria inversa a Celindar excepte quan la llei aplicable ho permeti expressament."
+              ]
+            }
+          },
+          {
+            "id": "automatedMisuse",
+            "title": {
+              "en": "Automated misuse",
+              "es": "Uso automatizado indebido",
+              "ca": "Ús automatitzat indegut"
+            },
+            "body": {
+              "en": [
+                "Do not scrape, probe, scan, overload, or attempt to bypass the security or access controls of Celindar, Google Calendar, or related services."
+              ],
+              "es": [
+                "No extraigas, sondees, escanees, sobrecargues ni intentes eludir controles de seguridad o acceso de Celindar, Google Calendar o servicios relacionados."
+              ],
+              "ca": [
+                "No extreguis, sondegis, escanegis, sobrecarreguis ni intentis eludir controls de seguretat o accés de Celindar, Google Calendar o serveis relacionats."
+              ]
+            }
+          },
+          {
+            "id": "reportingViolations",
+            "title": {
+              "en": "Reporting violations",
+              "es": "Comunicar infracciones",
+              "ca": "Comunicar infraccions"
+            },
+            "body": {
+              "en": [
+                "If you believe Celindar is being misused, email support@scriptiastories.com with enough detail to investigate. We may restrict use where this policy is breached."
+              ],
+              "es": [
+                "Si crees que Celindar se usa indebidamente, escribe a support@scriptiastories.com con detalle suficiente para investigar. Podemos restringir el uso cuando se incumpla esta política."
+              ],
+              "ca": [
+                "Si creus que Celindar s'utilitza indegudament, escriu a support@scriptiastories.com amb prou detall per investigar. Podem restringir l'ús quan s'incompleixi aquesta política."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

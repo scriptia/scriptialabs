@@ -1,13 +1,13 @@
 {
-  "_readme": "Celindar legal backfill. The translated product-agent payload is canonical; legalDir keeps the review Markdown beside it.",
+  "_readme": "Celindar iOS release. Validate with npx tsx scripts/publish-backfill.ts celindar --dry-run.",
   "betSlug": "celindar",
   "slug": "celindar",
   "accent": "auto-3",
   "status": "teaser",
   "supportEmail": "support@scriptiastories.com",
-  "externalRunId": "2026-W39-legal-backfill",
-  "legalDir": "../bets/product-agent/work/runs/2026-W39-legal-backfill/celindar/legal",
-  "legalPayload": "../bets/product-agent/work/runs/2026-W39-legal-backfill/celindar/legal/scriptialabs-patch/product-legal.payload.json",
+  "externalRunId": "2026-W53-celindar-ios",
+  "legalDir": "scripts/backfill/celindar",
+  "legalPayload": "scripts/backfill/celindar/product-legal.payload.json",
   "badges": [],
   "product": {
     "name": { "en": "Celindar", "es": "Celindar", "ca": "Celindar" },
