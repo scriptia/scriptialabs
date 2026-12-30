@@ -1,0 +1,879 @@
+{
+  "runId": "2026-W53-onepercent-legal",
+  "slug": "onepercent",
+  "supportEmail": "support@scriptiastories.com",
+  "legal": {
+    "documents": [
+      {
+        "docKey": "privacy",
+        "slug": "privacy",
+        "lastUpdated": "2026-12-29",
+        "title": {
+          "en": "OnePercent Privacy Policy",
+          "es": "Política de privacidad de OnePercent",
+          "ca": "Política de privadesa de OnePercent"
+        },
+        "description": {
+          "en": "How OnePercent uses Screen Time and keeps your goals on your iPhone.",
+          "es": "Cómo usa OnePercent Tiempo de uso y guarda tus metas en el iPhone.",
+          "ca": "Com OnePercent utilitza Temps d’ús i desa els objectius a l’iPhone."
+        },
+        "sections": [
+          {
+            "id": "introduction",
+            "title": {
+              "en": "Introduction",
+              "es": "Introducción",
+              "ca": "Introducció"
+            },
+            "body": {
+              "en": [
+                "This policy covers the OnePercent iPhone app from Idion. You can use it without an account."
+              ],
+              "es": [
+                "Esta política cubre la app OnePercent de Idion para iPhone. Puedes usarla sin cuenta."
+              ],
+              "ca": [
+                "Aquesta política cobreix l’app OnePercent d’Idion per a iPhone. La pots utilitzar sense compte."
+              ]
+            }
+          },
+          {
+            "id": "informationWeCollect",
+            "title": {
+              "en": "Information stored by OnePercent",
+              "es": "Información que guarda OnePercent",
+              "ca": "Informació que desa OnePercent"
+            },
+            "body": {
+              "en": [
+                "Your iPhone stores goals, progress, preferences, your reason for focusing, companion data and Screen Time settings. If you email support, we receive your address and what you send."
+              ],
+              "es": [
+                "Tu iPhone guarda metas, progreso, preferencias, tu motivo para concentrarte, datos del compañero y ajustes de Tiempo de uso. Si escribes a soporte, recibimos tu dirección y lo que envíes."
+              ],
+              "ca": [
+                "L’iPhone desa objectius, progrés, preferències, el motiu per concentrar-te, dades del company i ajustos de Temps d’ús. Si escrius a suport, rebem l’adreça i el que enviïs."
+              ]
+            }
+          },
+          {
+            "id": "doNotCollect",
+            "title": {
+              "en": "What we do not collect",
+              "es": "Lo que no recopilamos",
+              "ca": "El que no recopilem"
+            },
+            "body": {
+              "en": [
+                "Idion does not collect your Screen Time data, sell it, share it with third parties or use it for advertising, ad measurement, tracking or analytics. OnePercent includes no ad or analytics SDK."
+              ],
+              "es": [
+                "Idion no recopila tus datos de Tiempo de uso, no los vende ni los comparte con terceros, ni los usa para publicidad, medición de anuncios, seguimiento o analítica. OnePercent no incluye SDK de publicidad ni de analítica."
+              ],
+              "ca": [
+                "Idion no recull les dades de Temps d’ús, no les ven ni les comparteix amb tercers, ni les utilitza per a publicitat, mesurament d’anuncis, seguiment o analítica. OnePercent no inclou SDK de publicitat ni d’analítica."
+              ]
+            }
+          },
+          {
+            "id": "screenTime",
+            "title": {
+              "en": "Screen Time permission",
+              "es": "Permiso de Tiempo de uso",
+              "ca": "Permís de Temps d’ús"
+            },
+            "body": {
+              "en": [
+                "With your permission, Apple’s Screen Time tools let you choose apps, categories and websites. OnePercent uses protected selections and activity thresholds on your phone to apply limits, count break minutes and display reports. You can revoke permission in iOS Settings."
+              ],
+              "es": [
+                "Con tu permiso, Tiempo de uso de Apple permite elegir apps, categorías y sitios web. OnePercent usa selecciones protegidas y umbrales de actividad en tu teléfono para aplicar límites, contar minutos de descanso y mostrar informes. Puedes retirar el permiso en Ajustes de iOS."
+              ],
+              "ca": [
+                "Amb el teu permís, Temps d’ús d’Apple permet triar apps, categories i llocs web. OnePercent utilitza seleccions protegides i llindars d’activitat al telèfon per aplicar límits, comptar minuts de pausa i mostrar informes. Pots revocar el permís als ajustos d’iOS."
+              ]
+            }
+          },
+          {
+            "id": "notifications",
+            "title": {
+              "en": "Local reminders",
+              "es": "Recordatorios locales",
+              "ca": "Recordatoris locals"
+            },
+            "body": {
+              "en": [
+                "Optional reminders and limit alerts are scheduled locally. You can turn them off in iOS Settings."
+              ],
+              "es": [
+                "Los recordatorios y avisos de límite son opcionales y locales. Puedes desactivarlos en Ajustes de iOS."
+              ],
+              "ca": [
+                "Els recordatoris i avisos de límit són opcionals i locals. Pots desactivar-los als ajustos d’iOS."
+              ]
+            }
+          },
+          {
+            "id": "howWeUseInformation",
+            "title": {
+              "en": "How information is used",
+              "es": "Cómo se usa la información",
+              "ca": "Com s'utilitza la informació"
+            },
+            "body": {
+              "en": [
+                "Your device uses your data to track goals, calculate progress, show your companion and run the limits you set. Your widget and Screen Time extensions use shared local storage for these features."
+              ],
+              "es": [
+                "Tu dispositivo usa los datos para registrar metas, calcular el progreso, mostrar a tu compañero y aplicar tus límites. El widget y las extensiones de Tiempo de uso usan almacenamiento local compartido."
+              ],
+              "ca": [
+                "El dispositiu utilitza les dades per registrar objectius, calcular el progrés, mostrar el company i aplicar els límits. El giny i les extensions de Temps d’ús utilitzen emmagatzematge local compartit."
+              ]
+            }
+          },
+          {
+            "id": "thirdPartyServices",
+            "title": {
+              "en": "Apple and shared files",
+              "es": "Apple y archivos compartidos",
+              "ca": "Apple i fitxers compartits"
+            },
+            "body": {
+              "en": [
+                "Apple handles iOS permissions, device backups and widgets under its policies. If you export a backup, the destination you choose can read your goals, progress and settings. The file excludes app selections, usage readings and shield taps. Keep it private."
+              ],
+              "es": [
+                "Apple gestiona permisos, copias del dispositivo y widgets según sus políticas. Si exportas una copia, el destino elegido puede leer tus metas, progreso y ajustes. El archivo excluye selecciones de apps, registros de uso y pulsaciones en bloqueos. Guárdalo en privado."
+              ],
+              "ca": [
+                "Apple gestiona permisos, còpies del dispositiu i ginys segons les seves polítiques. Si exportes una còpia, la destinació triada pot llegir objectius, progrés i ajustos. El fitxer exclou seleccions d’apps, registres d’ús i tocs als bloquejos. Desa’l en privat."
+              ]
+            }
+          },
+          {
+            "id": "security",
+            "title": {
+              "en": "Security",
+              "es": "Seguridad",
+              "ca": "Seguretat"
+            },
+            "body": {
+              "en": [
+                "Use a device passcode and protect exported files. Anyone who can unlock your phone may see your goals and widgets."
+              ],
+              "es": [
+                "Usa un código de desbloqueo y protege los archivos exportados. Quien pueda desbloquear el teléfono puede ver tus metas y widgets."
+              ],
+              "ca": [
+                "Utilitza un codi de desbloqueig i protegeix els fitxers exportats. Qui pugui desbloquejar el telèfon pot veure els objectius i ginys."
+              ]
+            }
+          },
+          {
+            "id": "dataRetention",
+            "title": {
+              "en": "Retention and deletion",
+              "es": "Conservación y eliminación",
+              "ca": "Conservació i eliminació"
+            },
+            "body": {
+              "en": [
+                "Local records stay until you reset or delete the app. Delete exported copies separately. We keep support messages as needed to resolve requests and meet legal obligations."
+              ],
+              "es": [
+                "Los datos locales permanecen hasta que restablezcas o elimines la app. Borra las copias exportadas por separado. Conservamos mensajes de soporte para atender consultas y obligaciones legales."
+              ],
+              "ca": [
+                "Les dades locals es conserven fins que restableixis o eliminis l’app. Esborra les còpies exportades per separat. Conservem missatges de suport per atendre consultes i obligacions legals."
+              ]
+            }
+          },
+          {
+            "id": "internationalTransfers",
+            "title": {
+              "en": "International transfers",
+              "es": "Transferencias internacionales",
+              "ca": "Transferències internacionals"
+            },
+            "body": {
+              "en": [
+                "Idion does not transfer your Screen Time data abroad. Email providers and destinations you choose for exports may process your information in other countries."
+              ],
+              "es": [
+                "Idion no transfiere tus datos de Tiempo de uso al extranjero. Los proveedores de correo y destinos de exportación que elijas pueden tratar información en otros países."
+              ],
+              "ca": [
+                "Idion no transfereix les dades de Temps d’ús a l’estranger. Els proveïdors de correu i les destinacions que triïs poden tractar informació en altres països."
+              ]
+            }
+          },
+          {
+            "id": "userRights",
+            "title": {
+              "en": "Your choices and rights",
+              "es": "Tus opciones y derechos",
+              "ca": "Les teves opcions i drets"
+            },
+            "body": {
+              "en": [
+                "You can change permissions, edit goals and erase local data. To access, correct or delete information sent to support, contact us. You may complain to your local data protection authority."
+              ],
+              "es": [
+                "Puedes cambiar permisos, editar metas y borrar datos locales. Contáctanos para acceder a la información enviada a soporte, corregirla o eliminarla. Puedes reclamar ante la autoridad de protección de datos."
+              ],
+              "ca": [
+                "Pots canviar permisos, editar objectius i esborrar dades locals. Contacta amb nosaltres per accedir a la informació enviada a suport, corregir-la o eliminar-la. Pots reclamar davant l’autoritat de protecció de dades."
+              ]
+            }
+          },
+          {
+            "id": "childrensPrivacy",
+            "title": {
+              "en": "Children's privacy",
+              "es": "Privacidad de menores",
+              "ca": "Privadesa dels menors"
+            },
+            "body": {
+              "en": [
+                "OnePercent is not directed to children. We do not knowingly collect information from children through a OnePercent service. If you believe a child has provided us information in a support request, contact us so we can remove it."
+              ],
+              "es": [
+                "OnePercent no está dirigido a menores. No recopilamos deliberadamente información de menores mediante un servicio de OnePercent. Si crees que un menor nos ha proporcionado información en una solicitud de soporte, contáctanos para eliminarla."
+              ],
+              "ca": [
+                "OnePercent no s'adreça a menors. No recopilem deliberadament informació de menors mitjançant un servei de OnePercent. Si creus que un menor ens ha proporcionat informació en una sol·licitud de suport, contacta'ns per eliminar-la."
+              ]
+            }
+          },
+          {
+            "id": "changes",
+            "title": {
+              "en": "Changes",
+              "es": "Cambios",
+              "ca": "Canvis"
+            },
+            "body": {
+              "en": [
+                "We update this page and its date when our practices change."
+              ],
+              "es": [
+                "Actualizaremos esta página y su fecha si cambian nuestras prácticas."
+              ],
+              "ca": [
+                "Actualitzarem aquesta pàgina i la data si canvien les nostres pràctiques."
+              ]
+            }
+          },
+          {
+            "id": "contact",
+            "title": {
+              "en": "Contact",
+              "es": "Contacto",
+              "ca": "Contacte"
+            },
+            "body": {
+              "en": [
+                "For questions about this policy, email support@scriptiastories.com. For legal notices, email legal@scriptiastories.com."
+              ],
+              "es": [
+                "Para preguntas sobre esta política, escribe a support@scriptiastories.com. Para avisos legales, escribe a legal@scriptiastories.com."
+              ],
+              "ca": [
+                "Per a preguntes sobre aquesta política, escriu a support@scriptiastories.com. Per a avisos legals, escriu a legal@scriptiastories.com."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "docKey": "terms",
+        "slug": "terms",
+        "labelKey": "termsEula",
+        "lastUpdated": "2026-12-29",
+        "title": {
+          "en": "OnePercent Terms of Use",
+          "es": "Términos de uso de OnePercent",
+          "ca": "Termes d'ús de OnePercent"
+        },
+        "description": {
+          "en": "The end-user licence agreement for the OnePercent app.",
+          "es": "El acuerdo de licencia de usuario final de la app OnePercent.",
+          "ca": "L'acord de llicència d'usuari final de l'app OnePercent."
+        },
+        "sections": [
+          {
+            "id": "licenceScope",
+            "title": {
+              "en": "Licence and scope",
+              "es": "Licencia y alcance",
+              "ca": "Llicència i abast"
+            },
+            "body": {
+              "en": [
+                "These Terms are the end-user licence agreement between you and Idion for OnePercent. We grant you a personal, non-exclusive, non-transferable, revocable licence to use OnePercent for your own use on devices you own or control, subject to applicable store usage rules.",
+                "You may not sell, rent, sublicense, redistribute, copy, modify, decompile, or reverse engineer OnePercent except where applicable law expressly permits it."
+              ],
+              "es": [
+                "Estos Términos son el acuerdo de licencia de usuario final entre tú e Idion para OnePercent. Te concedemos una licencia personal, no exclusiva, intransferible y revocable para usar OnePercent en dispositivos que poseas o controles, conforme a las reglas de la tienda.",
+                "No puedes vender, alquilar, sublicenciar, redistribuir, copiar, modificar, descompilar ni aplicar ingeniería inversa a OnePercent salvo cuando la ley lo permita expresamente."
+              ],
+              "ca": [
+                "Aquests Termes són l'acord de llicència d'usuari final entre tu i Idion per a OnePercent. Et concedim una llicència personal, no exclusiva, intransferible i revocable per usar OnePercent en dispositius que posseeixis o controlis, d'acord amb les regles de la botiga.",
+                "No pots vendre, llogar, sublicenciar, redistribuir, copiar, modificar, descompilar ni aplicar enginyeria inversa a OnePercent excepte quan la llei ho permeti expressament."
+              ]
+            }
+          },
+          {
+            "id": "eligibility",
+            "title": {
+              "en": "Eligibility",
+              "es": "Elegibilidad",
+              "ca": "Elegibilitat"
+            },
+            "body": {
+              "en": [
+                "You must be able to enter a binding agreement where you live. If you use OnePercent for another person or organisation, you confirm that you are authorised to accept these Terms."
+              ],
+              "es": [
+                "Debes poder celebrar un acuerdo vinculante donde vives. Si usas OnePercent para otra persona u organización, confirmas que estás autorizado a aceptar estos Términos."
+              ],
+              "ca": [
+                "Has de poder formalitzar un acord vinculant on vius. Si uses OnePercent per a una altra persona o organització, confirmes que estàs autoritzat a acceptar aquests Termes."
+              ]
+            }
+          },
+          {
+            "id": "acceptableUse",
+            "title": {
+              "en": "Acceptable use",
+              "es": "Uso aceptable",
+              "ca": "Ús acceptable"
+            },
+            "body": {
+              "en": [
+                "Use OnePercent lawfully and as intended. The Acceptable Use Policy forms part of these Terms."
+              ],
+              "es": [
+                "Usa OnePercent legalmente y conforme a su finalidad. La Política de uso aceptable forma parte de estos Términos."
+              ],
+              "ca": [
+                "Fes servir OnePercent legalment i d'acord amb la seva finalitat. La Política d'ús acceptable forma part d'aquests Termes."
+              ]
+            }
+          },
+          {
+            "id": "feedback",
+            "title": {
+              "en": "Feedback",
+              "es": "Comentarios",
+              "ca": "Comentaris"
+            },
+            "body": {
+              "en": [
+                "If you send us suggestions about OnePercent, we may use them without obligation to you. This does not transfer ownership of your tasks or other local content."
+              ],
+              "es": [
+                "Si nos envías sugerencias sobre OnePercent, podremos usarlas sin obligación contigo. Esto no transfiere la propiedad de tus tareas u otro contenido local."
+              ],
+              "ca": [
+                "Si ens envies suggeriments sobre OnePercent, els podrem utilitzar sense cap obligació envers tu. Això no transfereix la propietat de les teves tasques ni d'altre contingut local."
+              ]
+            }
+          },
+          {
+            "id": "intellectualProperty",
+            "title": {
+              "en": "Intellectual property",
+              "es": "Propiedad intelectual",
+              "ca": "Propietat intel·lectual"
+            },
+            "body": {
+              "en": [
+                "OnePercent, its software, design, and content belong to Idion and its licensors. These Terms grant a licence to use the app, not ownership of it."
+              ],
+              "es": [
+                "OnePercent, su software, diseño y contenido pertenecen a Idion y sus licenciantes. Estos Términos conceden una licencia de uso, no propiedad."
+              ],
+              "ca": [
+                "OnePercent, el seu programari, disseny i contingut pertanyen a Idion i als seus llicenciants. Aquests Termes concedeixen una llicència d'ús, no propietat."
+              ]
+            }
+          },
+          {
+            "id": "availability",
+            "title": {
+              "en": "Availability",
+              "es": "Disponibilidad",
+              "ca": "Disponibilitat"
+            },
+            "body": {
+              "en": [
+                "Screen Time features require a compatible iPhone, permission and iOS support. Limits and usage estimates may vary."
+              ],
+              "es": [
+                "Las funciones de Tiempo de uso requieren un iPhone compatible, permiso y soporte de iOS. Los límites y estimaciones pueden variar."
+              ],
+              "ca": [
+                "Les funcions de Temps d’ús requereixen un iPhone compatible, permís i suport d’iOS. Els límits i les estimacions poden variar."
+              ]
+            }
+          },
+          {
+            "id": "serviceModifications",
+            "title": {
+              "en": "Changes to OnePercent",
+              "es": "Cambios en OnePercent",
+              "ca": "Canvis a OnePercent"
+            },
+            "body": {
+              "en": [
+                "We may change, add, or remove features as OnePercent develops. We will make reasonable efforts to give notice where a material change affects the app."
+              ],
+              "es": [
+                "Podemos cambiar, añadir o retirar funciones a medida que OnePercent evoluciona. Haremos esfuerzos razonables por avisar cuando un cambio material afecte a la app."
+              ],
+              "ca": [
+                "Podem canviar, afegir o retirar funcions a mesura que OnePercent evoluciona. Farem esforços raonables per avisar quan un canvi material afecti l'app."
+              ]
+            }
+          },
+          {
+            "id": "thirdPartyLinks",
+            "title": {
+              "en": "Third-party services",
+              "es": "Servicios de terceros",
+              "ca": "Serveis de tercers"
+            },
+            "body": {
+              "en": [
+                "Apple services and sites you open have their own terms and privacy policies."
+              ],
+              "es": [
+                "Los servicios de Apple y las webs que abras tienen sus propias condiciones y políticas de privacidad."
+              ],
+              "ca": [
+                "Els serveis d’Apple i els webs que obris tenen condicions i polítiques de privadesa pròpies."
+              ]
+            }
+          },
+          {
+            "id": "thirdPartyTerms",
+            "title": {
+              "en": "Third-party terms",
+              "es": "Términos de terceros",
+              "ca": "Termes de tercers"
+            },
+            "body": {
+              "en": [
+                "You must comply with applicable third-party terms when using OnePercent. Apple and its subsidiaries are third-party beneficiaries of these Terms for the App Store version and may enforce them."
+              ],
+              "es": [
+                "Debes cumplir los términos de terceros aplicables al usar OnePercent. Apple y sus filiales son terceros beneficiarios de estos Términos para la versión de App Store y pueden hacerlos cumplir."
+              ],
+              "ca": [
+                "Has de complir els termes de tercers aplicables en usar OnePercent. Apple i les seves filials són tercers beneficiaris d'aquests Termes per a la versió d'App Store i els poden fer complir."
+              ]
+            }
+          },
+          {
+            "id": "termination",
+            "title": {
+              "en": "Ending use",
+              "es": "Finalizar el uso",
+              "ca": "Finalitzar l'ús"
+            },
+            "body": {
+              "en": [
+                "You can stop using OnePercent by deleting the app. We may restrict use where required by law or after a material breach of these terms."
+              ],
+              "es": [
+                "Puedes dejar de usar OnePercent eliminando la app. Podemos restringir su uso si la ley lo exige o ante un incumplimiento grave."
+              ],
+              "ca": [
+                "Pots deixar d’utilitzar OnePercent eliminant l’app. Podem restringir-ne l’ús si ho exigeix la llei o davant un incompliment greu."
+              ]
+            }
+          },
+          {
+            "id": "disclaimers",
+            "title": {
+              "en": "Disclaimers",
+              "es": "Exenciones",
+              "ca": "Exempcions"
+            },
+            "body": {
+              "en": [
+                "OnePercent is provided as is and as available to the extent permitted by law. Nothing in these Terms limits consumer rights that cannot lawfully be limited."
+              ],
+              "es": [
+                "OnePercent se proporciona tal cual y según disponibilidad en la medida permitida por la ley. Nada de estos Términos limita derechos de consumo que no puedan limitarse legalmente."
+              ],
+              "ca": [
+                "OnePercent es proporciona tal com està i segons disponibilitat en la mesura permesa per la llei. Res d'aquests Termes limita drets de consum que no es puguin limitar legalment."
+              ]
+            }
+          },
+          {
+            "id": "limitationOfLiability",
+            "title": {
+              "en": "Limitation of liability",
+              "es": "Limitación de responsabilidad",
+              "ca": "Limitació de responsabilitat"
+            },
+            "body": {
+              "en": [
+                "To the extent permitted by law, Idion is not liable for indirect, incidental, special, or consequential loss arising from OnePercent. Nothing excludes liability that cannot lawfully be excluded."
+              ],
+              "es": [
+                "En la medida permitida por la ley, Idion no responde de pérdidas indirectas, incidentales, especiales o consecuentes derivadas de OnePercent. Nada excluye responsabilidad que no pueda excluirse legalmente."
+              ],
+              "ca": [
+                "En la mesura permesa per la llei, Idion no respon de pèrdues indirectes, incidentals, especials o conseqüents derivades de OnePercent. Res no exclou responsabilitat que no es pugui excloure legalment."
+              ]
+            }
+          },
+          {
+            "id": "disputeResolution",
+            "title": {
+              "en": "Resolving a dispute",
+              "es": "Resolución de conflictos",
+              "ca": "Resolució de conflictes"
+            },
+            "body": {
+              "en": [
+                "Contact legal@scriptiastories.com first if something goes wrong. If we cannot resolve it informally, the courts identified below have jurisdiction, subject to mandatory consumer protections where you live."
+              ],
+              "es": [
+                "Contacta primero con legal@scriptiastories.com si surge un problema. Si no podemos resolverlo informalmente, tendrán jurisdicción los tribunales indicados abajo, sin perjuicio de protecciones obligatorias del consumidor."
+              ],
+              "ca": [
+                "Contacta primer amb legal@scriptiastories.com si sorgeix un problema. Si no el podem resoldre informalment, tindran jurisdicció els tribunals indicats a continuació, sense perjudici de proteccions obligatòries del consumidor."
+              ]
+            }
+          },
+          {
+            "id": "governingLaw",
+            "title": {
+              "en": "Governing law",
+              "es": "Ley aplicable",
+              "ca": "Llei aplicable"
+            },
+            "body": {
+              "en": [
+                "OnePercent is operated by Idion in Spain. These Terms are governed by Spanish law, without prejudice to mandatory consumer protections in your country of residence."
+              ],
+              "es": [
+                "OnePercent es operado por Idion en España. Estos Términos se rigen por la ley española, sin perjuicio de las protecciones obligatorias del consumidor en tu país de residencia."
+              ],
+              "ca": [
+                "OnePercent és operat per Idion a Espanya. Aquests Termes es regeixen per la llei espanyola, sense perjudici de les proteccions obligatòries del consumidor al teu país de residència."
+              ]
+            }
+          },
+          {
+            "id": "exportCompliance",
+            "title": {
+              "en": "Export compliance",
+              "es": "Cumplimiento de exportación",
+              "ca": "Compliment d'exportació"
+            },
+            "body": {
+              "en": [
+                "You may not use or export OnePercent except as permitted by the laws of Spain, the European Union, the United States, and the place where you obtained it."
+              ],
+              "es": [
+                "No puedes usar ni exportar OnePercent salvo conforme a las leyes de España, la Unión Europea, Estados Unidos y el lugar donde lo obtuviste."
+              ],
+              "ca": [
+                "No pots utilitzar ni exportar OnePercent excepte d'acord amb les lleis d'Espanya, la Unió Europea, els Estats Units i el lloc on l'has obtingut."
+              ]
+            }
+          },
+          {
+            "id": "appStoreTerms",
+            "title": {
+              "en": "App Store terms",
+              "es": "Términos de App Store",
+              "ca": "Termes de l'App Store"
+            },
+            "body": {
+              "en": [
+                "For the App Store version, these Terms are between you and Idion, not Apple. Apple has no obligation to provide maintenance or support and is not responsible for addressing claims relating to OnePercent. If the app fails to conform to an applicable warranty, you may notify Apple, which may refund the purchase price if any; Apple has no other warranty obligation."
+              ],
+              "es": [
+                "Para la versión de App Store, estos Términos son entre tú e Idion, no Apple. Apple no tiene obligación de mantenimiento o soporte y no es responsable de reclamaciones sobre OnePercent. Si la app incumple una garantía aplicable, puedes avisar a Apple, que podrá reembolsar el precio si lo hubiera; Apple no tiene otra obligación de garantía."
+              ],
+              "ca": [
+                "Per a la versió d'App Store, aquests Termes són entre tu i Idion, no Apple. Apple no té obligació de manteniment o suport i no és responsable de reclamacions sobre OnePercent. Si l'app incompleix una garantia aplicable, pots avisar Apple, que podrà reemborsar el preu si n'hi hagués; Apple no té cap altra obligació de garantia."
+              ]
+            }
+          },
+          {
+            "id": "whoWeAre",
+            "title": {
+              "en": "Who we are",
+              "es": "Quiénes somos",
+              "ca": "Qui som"
+            },
+            "body": {
+              "en": [
+                "OnePercent is published by Idion, Roc Boronat 138, 08018 Barcelona, Spain. For app support email support@scriptiastories.com. For legal questions email legal@scriptiastories.com."
+              ],
+              "es": [
+                "OnePercent es publicado por Idion, Roc Boronat 138, 08018 Barcelona, España. Para soporte escribe a support@scriptiastories.com. Para cuestiones legales escribe a legal@scriptiastories.com."
+              ],
+              "ca": [
+                "OnePercent és publicat per Idion, Roc Boronat 138, 08018 Barcelona, Espanya. Per a suport escriu a support@scriptiastories.com. Per a qüestions legals escriu a legal@scriptiastories.com."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "docKey": "contact",
+        "slug": "contact",
+        "lastUpdated": "2026-12-29",
+        "title": {
+          "en": "Contact OnePercent",
+          "es": "Contacto de OnePercent",
+          "ca": "Contacte de OnePercent"
+        },
+        "description": {
+          "en": "How to contact Idion about OnePercent.",
+          "es": "Cómo contactar con Idion sobre OnePercent.",
+          "ca": "Com contactar amb Idion sobre OnePercent."
+        },
+        "sections": [
+          {
+            "id": "support",
+            "title": {
+              "en": "Support",
+              "es": "Soporte",
+              "ca": "Suport"
+            },
+            "body": {
+              "en": [
+                "For help with OnePercent, email support@scriptiastories.com with your iOS and app versions and the steps that led to the problem. For limits, check Screen Time access in Settings first. Please keep usage reports, app selections and backups private."
+              ],
+              "es": [
+                "Para obtener ayuda con OnePercent, escribe a support@scriptiastories.com con las versiones de iOS y la app y los pasos para reproducir el problema. Si fallan los límites, comprueba los permisos de Tiempo de uso en Ajustes. Mantén en privado informes, selecciones y copias."
+              ],
+              "ca": [
+                "Per obtenir ajuda amb OnePercent, escriu a support@scriptiastories.com amb les versions d’iOS i de l’app i els passos per reproduir el problema. Si fallen els límits, comprova els permisos de Temps d’ús als ajustos. Mantén privats els informes, les seleccions i les còpies."
+              ]
+            }
+          },
+          {
+            "id": "privacy",
+            "title": {
+              "en": "Privacy",
+              "es": "Privacidad",
+              "ca": "Privadesa"
+            },
+            "body": {
+              "en": [
+                "For privacy requests, email support@scriptiastories.com. We can help with information sent to support. Only you can access your local records through OnePercent."
+              ],
+              "es": [
+                "Para consultas de privacidad, escribe a support@scriptiastories.com. Podemos ayudarte con los datos enviados a soporte. Solo tú puedes acceder a tus registros locales desde OnePercent."
+              ],
+              "ca": [
+                "Per a consultes de privadesa, escriu a support@scriptiastories.com. Podem ajudar-te amb les dades enviades a suport. Només tu pots accedir als registres locals des de OnePercent."
+              ]
+            }
+          },
+          {
+            "id": "security",
+            "title": {
+              "en": "Security",
+              "es": "Seguridad",
+              "ca": "Seguretat"
+            },
+            "body": {
+              "en": [
+                "To report a security problem, email legal@scriptiastories.com with enough detail to reproduce it. We will acknowledge good-faith reports and ask that you do not exploit a vulnerability."
+              ],
+              "es": [
+                "Para informar de un problema de seguridad, escribe a legal@scriptiastories.com con detalle suficiente para reproducirlo. Confirmaremos los avisos de buena fe y pedimos que no explotes una vulnerabilidad."
+              ],
+              "ca": [
+                "Per informar d'un problema de seguretat, escriu a legal@scriptiastories.com amb prou detall per reproduir-lo. Confirmarem els avisos de bona fe i demanem que no explotis cap vulnerabilitat."
+              ]
+            }
+          },
+          {
+            "id": "legal",
+            "title": {
+              "en": "Legal notices",
+              "es": "Avisos legales",
+              "ca": "Avisos legals"
+            },
+            "body": {
+              "en": [
+                "For legal notices or questions about these Terms, email legal@scriptiastories.com. OnePercent is published by Idion, Roc Boronat 138, 08018 Barcelona, Spain."
+              ],
+              "es": [
+                "Para avisos legales o preguntas sobre estos Términos, escribe a legal@scriptiastories.com. OnePercent es publicado por Idion, Roc Boronat 138, 08018 Barcelona, España."
+              ],
+              "ca": [
+                "Per a avisos legals o preguntes sobre aquests Termes, escriu a legal@scriptiastories.com. OnePercent és publicat per Idion, Roc Boronat 138, 08018 Barcelona, Espanya."
+              ]
+            }
+          },
+          {
+            "id": "responseTime",
+            "title": {
+              "en": "Response time",
+              "es": "Tiempo de respuesta",
+              "ca": "Temps de resposta"
+            },
+            "body": {
+              "en": [
+                "We aim to respond within a few business days. Where law sets a deadline for a request, we respond within that deadline."
+              ],
+              "es": [
+                "Nuestro objetivo es responder en unos días laborables. Cuando la ley establezca un plazo para una solicitud, responderemos dentro de ese plazo."
+              ],
+              "ca": [
+                "El nostre objectiu és respondre en uns dies laborables. Quan la llei estableixi un termini per a una sol·licitud, respondrem dins d'aquest termini."
+              ]
+            }
+          },
+          {
+            "id": "languages",
+            "title": {
+              "en": "Languages",
+              "es": "Idiomas",
+              "ca": "Idiomes"
+            },
+            "body": {
+              "en": [
+                "We can help in English, Spanish, and Catalan."
+              ],
+              "es": [
+                "Podemos ayudar en inglés, español y catalán."
+              ],
+              "ca": [
+                "Podem ajudar en anglès, castellà i català."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "docKey": "acceptableUse",
+        "slug": "acceptable-use",
+        "lastUpdated": "2026-12-29",
+        "title": {
+          "en": "OnePercent Acceptable Use Policy",
+          "es": "Política de uso aceptable de OnePercent",
+          "ca": "Política d'ús acceptable de OnePercent"
+        },
+        "description": {
+          "en": "What is not allowed when using OnePercent.",
+          "es": "Lo que no está permitido al usar OnePercent.",
+          "ca": "El que no està permès en utilitzar OnePercent."
+        },
+        "sections": [
+          {
+            "id": "prohibitedBehaviour",
+            "title": {
+              "en": "Use OnePercent lawfully",
+              "es": "Usa OnePercent legalmente",
+              "ca": "Utilitza OnePercent legalment"
+            },
+            "body": {
+              "en": [
+                "Do not use OnePercent to break the law, harm anyone, or interfere with the app or its connected services."
+              ],
+              "es": [
+                "No uses OnePercent para infringir la ley, perjudicar a alguien o interferir con la app o sus servicios conectados."
+              ],
+              "ca": [
+                "No utilitzis OnePercent per infringir la llei, perjudicar ningú o interferir amb l'app o els seus serveis connectats."
+              ]
+            }
+          },
+          {
+            "id": "abuseAndFraud",
+            "title": {
+              "en": "Abuse and fraud",
+              "es": "Abuso y fraude",
+              "ca": "Abús i frau"
+            },
+            "body": {
+              "en": [
+                "Do not use OnePercent in connection with fraud, impersonation, or attempts to obtain services or access that you are not entitled to use."
+              ],
+              "es": [
+                "No uses OnePercent en relación con fraude, suplantación o intentos de obtener servicios o acceso a los que no tienes derecho."
+              ],
+              "ca": [
+                "No utilitzis OnePercent en relació amb frau, suplantació o intents d'obtenir serveis o accés als quals no tens dret."
+              ]
+            }
+          },
+          {
+            "id": "reverseEngineering",
+            "title": {
+              "en": "Reverse engineering",
+              "es": "Ingeniería inversa",
+              "ca": "Enginyeria inversa"
+            },
+            "body": {
+              "en": [
+                "Do not copy, modify, decompile, disassemble, or reverse engineer OnePercent except where applicable law expressly permits it."
+              ],
+              "es": [
+                "No copies, modifiques, descompiles, desmontes ni apliques ingeniería inversa a OnePercent salvo cuando la ley aplicable lo permita expresamente."
+              ],
+              "ca": [
+                "No copiïs, modifiquis, descompilis, desmuntis ni apliquis enginyeria inversa a OnePercent excepte quan la llei aplicable ho permeti expressament."
+              ]
+            }
+          },
+          {
+            "id": "automatedMisuse",
+            "title": {
+              "en": "Automated misuse",
+              "es": "Uso automatizado indebido",
+              "ca": "Ús automatitzat indegut"
+            },
+            "body": {
+              "en": [
+                "Do not automate access to misuse Screen Time permissions, extract activity data or interfere with another person’s device."
+              ],
+              "es": [
+                "No automatices el acceso para abusar de los permisos de Tiempo de uso, extraer datos de actividad o interferir con el dispositivo de otra persona."
+              ],
+              "ca": [
+                "No automatitzis l’accés per abusar dels permisos de Temps d’ús, extreure dades d’activitat o interferir amb el dispositiu d’una altra persona."
+              ]
+            }
+          },
+          {
+            "id": "reportingViolations",
+            "title": {
+              "en": "Reporting violations",
+              "es": "Comunicar infracciones",
+              "ca": "Comunicar infraccions"
+            },
+            "body": {
+              "en": [
+                "If you believe OnePercent is being misused, email support@scriptiastories.com with enough detail to investigate. We may restrict use where this policy is breached."
+              ],
+              "es": [
+                "Si crees que OnePercent se usa indebidamente, escribe a support@scriptiastories.com con detalle suficiente para investigar. Podemos restringir el uso cuando se incumpla esta política."
+              ],
+              "ca": [
+                "Si creus que OnePercent s'utilitza indegudament, escriu a support@scriptiastories.com amb prou detall per investigar. Podem restringir l'ús quan s'incompleixi aquesta política."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
